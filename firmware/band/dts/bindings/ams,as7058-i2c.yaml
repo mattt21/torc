@@ -1,0 +1,15 @@
+# Local binding: MIKROE-6851 Life Metrics Click exposes AS7058A over I2C (0x55).
+# Used only by the DK + evaluation kits overlay (nrf54l15dk_nrf54l15_cpuapp.overlay);
+# the Rev D pod binds AS7058A on SPIM22 via ams,as7058.yaml.
+# SPDX-License-Identifier: Apache-2.0
+
+description: ams OSRAM AS7058 / AS7058A vital-sign analog front end (I2C mode, Click kit)
+
+compatible: "ams,as7058-i2c"
+
+include: i2c-device.yaml
+
+properties:
+  int-gpios:
+    type: phandle-array
+    description: Host pin connected to the AS7058 INT output.

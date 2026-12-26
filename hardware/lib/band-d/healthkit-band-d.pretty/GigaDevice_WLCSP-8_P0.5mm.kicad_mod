@@ -1,0 +1,195 @@
+(footprint "GigaDevice_WLCSP-8_P0.5mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "GigaDevice GD25LE64E WLCSP 8-ball (2 x 4), 0.5 mm pitch, 0.47 mm tall; body outline estimated (not published)")
+	(tags "gd25le64e wlcsp")
+	(property "Reference" "REF**"
+		(at 0 -1.9 0)
+		(layer "F.SilkS")
+		(uuid "972532fe-b062-5d19-bf0b-e3ffd55aaa22")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "GigaDevice_WLCSP-8_P0.5mm"
+		(at 0 1.9 0)
+		(layer "F.Fab")
+		(uuid "0f95f0f0-7edc-54b6-8ee1-1319c8e301a6")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.gigadevice.com/"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "76d71a6e-7867-5f84-bc69-852341dc3bbe")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Description" "GigaDevice GD25LE64E WLCSP 8-ball (2 x 4), 0.5 mm pitch, 0.47 mm tall; body outline estimated (not published)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2f2813d8-a5ef-5204-8ae4-6befc79c7318")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.55 -1.05)
+		(end 0.55 -1.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fc4156cc-62ba-5c6e-a170-17940d897cbf")
+	)
+	(fp_line
+		(start 0.55 -1.05)
+		(end 0.55 1.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9681f8ac-74e7-5bf3-b675-c653c82927da")
+	)
+	(fp_line
+		(start 0.55 1.05)
+		(end -0.55 1.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "99d1464a-590e-5169-b04c-2777582a52f0")
+	)
+	(fp_line
+		(start -0.55 1.05)
+		(end -0.55 -1.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a939a958-ad56-5bc8-92ab-89e64e8ab65d")
+	)
+	(fp_line
+		(start -0.8 -1.3)
+		(end 0.8 -1.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "484a3740-e80e-5c0b-af0b-424e6ebffeac")
+	)
+	(fp_line
+		(start 0.8 -1.3)
+		(end 0.8 1.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e0181f8d-ed41-5df4-9a4b-8f8b95cda2f7")
+	)
+	(fp_line
+		(start 0.8 1.3)
+		(end -0.8 1.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0353707b-ddca-5fe5-97e2-fdc6df82f96e")
+	)
+	(fp_line
+		(start -0.8 1.3)
+		(end -0.8 -1.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bf028974-4bf7-5547-adf4-c96a5bbe43cb")
+	)
+	(fp_circle
+		(center -0.7 -1.2)
+		(end -0.62 -1.2)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "511c50cf-0f2c-5380-8c12-9e128e152f4b")
+	)
+	(pad "A1" smd circle
+		(at -0.25 -0.75)
+		(size 0.27 0.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "59224830-1167-5218-8c4b-d3aba908433b")
+	)
+	(pad "A2" smd circle
+		(at 0.25 -0.75)
+		(size 0.27 0.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5c4c16fd-dbc2-5923-a017-b0b2fcb6bab9")
+	)
+	(pad "B1" smd circle
+		(at -0.25 -0.25)
+		(size 0.27 0.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "35e77257-4ef6-5060-8c3a-0b8f62352a23")
+	)
+	(pad "B2" smd circle
+		(at 0.25 -0.25)
+		(size 0.27 0.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a6d508b0-ec38-589a-8569-05818f37809f")
+	)
+	(pad "C1" smd circle
+		(at -0.25 0.25)
+		(size 0.27 0.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "333e2ef2-2d66-52fe-b389-e7237858efed")
+	)
+	(pad "C2" smd circle
+		(at 0.25 0.25)
+		(size 0.27 0.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7d0cd4c4-c507-53bd-ad5b-b102af006840")
+	)
+	(pad "D1" smd circle
+		(at -0.25 0.75)
+		(size 0.27 0.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "897de49c-dd2b-5f6a-9b07-9f468135fce9")
+	)
+	(pad "D2" smd circle
+		(at 0.25 0.75)
+		(size 0.27 0.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4d8a181c-d788-576e-a058-c01b2ac600d1")
+	)
+	(embedded_fonts no)
+)

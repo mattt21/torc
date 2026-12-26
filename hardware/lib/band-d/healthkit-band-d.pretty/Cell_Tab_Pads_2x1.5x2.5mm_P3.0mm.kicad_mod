@@ -1,0 +1,161 @@
+(footprint "Cell_Tab_Pads_2x1.5x2.5mm_P3.0mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Two 1.5 x 2.5 mm solder pads at 3.0 mm for LiPo cell leads; pad 1 = +")
+	(tags "battery cell tab pads")
+	(property "Reference" "REF**"
+		(at 0 -2.1 0)
+		(layer "F.SilkS")
+		(uuid "2a819fd6-b6bb-585b-b16f-4f05ccd21f11")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "Cell_Tab_Pads_2x1.5x2.5mm_P3.0mm"
+		(at 0 2.1 0)
+		(layer "F.Fab")
+		(uuid "98f566de-dd89-55e3-acee-851bae45aae7")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "65449bef-8787-5abc-95a6-1cd4e8fc58d8")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Description" "Two 1.5 x 2.5 mm solder pads at 3.0 mm for LiPo cell leads; pad 1 = +"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "107d7896-9da7-594f-bcaa-540bbd9fc413")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -2.25 -1.25)
+		(end 2.25 -1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0c922666-65ff-5819-b3af-b051c99fdf84")
+	)
+	(fp_line
+		(start 2.25 -1.25)
+		(end 2.25 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f0f3d525-a642-554a-bf2d-78c439666426")
+	)
+	(fp_line
+		(start 2.25 1.25)
+		(end -2.25 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6871a80e-259b-5aae-aad1-405521a2e321")
+	)
+	(fp_line
+		(start -2.25 1.25)
+		(end -2.25 -1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "75894869-214b-5678-b805-b0a92bd77be5")
+	)
+	(fp_line
+		(start -2.5 -1.5)
+		(end 2.5 -1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b3242559-0111-5166-a979-7064002b43cf")
+	)
+	(fp_line
+		(start 2.5 -1.5)
+		(end 2.5 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ee817b37-0288-5cdb-a84d-2bed43bbf0f4")
+	)
+	(fp_line
+		(start 2.5 1.5)
+		(end -2.5 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "989ad031-fa1d-5eeb-a53e-3846afc72209")
+	)
+	(fp_line
+		(start -2.5 1.5)
+		(end -2.5 -1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e9443534-0696-54c4-8c01-624a1f37b469")
+	)
+	(fp_circle
+		(center -2.6 -1.6)
+		(end -2.52 -1.6)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "705acf6d-37ec-521c-aa84-86403d04e514")
+	)
+	(pad "1" smd roundrect
+		(at -1.5 0)
+		(size 1.5 2.5)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "51b8106c-25c1-5220-8b0b-61913d834603")
+	)
+	(pad "2" smd roundrect
+		(at 1.5 0)
+		(size 1.5 2.5)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "da480fa8-bee1-546a-9639-a19cdfab5d42")
+	)
+	(embedded_fonts no)
+)

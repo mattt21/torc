@@ -1,0 +1,47 @@
+/*
+ * nRF54L15 DK Click-only optical capture overlay (KIT_WIRING.md Stage 0).
+ * Disables Bus A (nPM1304-EK MFD/regulators/charger, ADXL367, TMP119, DA7280)
+ * and SPIM00 so zero PMIC, charger, or Bus A drivers are compiled or instantiated.
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+&npm1300_ldsw2 {
+	status = "disabled";
+};
+
+&npm1300_regulators {
+	status = "disabled";
+};
+
+&npm1300_charger {
+	status = "disabled";
+};
+
+&npm1300_pmic {
+	status = "disabled";
+};
+
+&accel {
+	status = "disabled";
+};
+
+&skin_temp {
+	status = "disabled";
+};
+
+&haptic {
+	status = "disabled";
+};
+
+&i2c21 {
+	status = "disabled";
+};
+
+&flash_probe {
+	status = "disabled";
+};
+
+&spi00 {
+	status = "disabled";
+};

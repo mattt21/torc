@@ -1,0 +1,150 @@
+(footprint "Bourns_SOD-323_CDSOD323"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Bourns CDSOD323-T15C bidirectional SOD-323 TVS, 2.70x1.45x1.14 mm max (p. 2 recommended footprint)")
+	(tags "tvs bourns sod323 cdsod323")
+	(property "Reference" "REF**"
+		(at 0 -1.55 0)
+		(layer "F.SilkS")
+		(uuid "50c64d21-320c-586e-a047-4b4a73967aa0")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "Bourns_SOD-323_CDSOD323"
+		(at 0 1.55 0)
+		(layer "F.Fab")
+		(uuid "2979ffa1-4f45-52f9-ab5f-d1eba16392e2")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/CDSOD323-TxxC.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5aec8e75-224c-51db-aca4-5971652cbe09")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Description" "Bourns CDSOD323-T15C bidirectional SOD-323 TVS, 2.70x1.45x1.14 mm max (p. 2 recommended footprint)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "17a7c935-f500-5bf5-9cac-2258b863217e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.35 -0.725)
+		(end 1.35 -0.725)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6ef9815c-de75-5994-8d6f-753110b46cf6")
+	)
+	(fp_line
+		(start 1.35 -0.725)
+		(end 1.35 0.725)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cbc66968-f073-5b1c-957e-7e7343b26ba6")
+	)
+	(fp_line
+		(start 1.35 0.725)
+		(end -1.35 0.725)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f63eb9d6-0361-5222-b060-cac44237d8d6")
+	)
+	(fp_line
+		(start -1.35 0.725)
+		(end -1.35 -0.725)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "422e7ee0-684b-5a78-8d7f-e901497d1dd9")
+	)
+	(fp_line
+		(start -1.75 -0.95)
+		(end 1.75 -0.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "499f7d0e-2b05-5dc4-ad86-9c91759ac0ca")
+	)
+	(fp_line
+		(start 1.75 -0.95)
+		(end 1.75 0.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "90d65a4d-671f-504d-9103-ed5b192221c3")
+	)
+	(fp_line
+		(start 1.75 0.95)
+		(end -1.75 0.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "02aa2826-8ca1-592e-91bb-0130987e438c")
+	)
+	(fp_line
+		(start -1.75 0.95)
+		(end -1.75 -0.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0d0d3eb0-317c-5a4a-8f04-f728963780ba")
+	)
+	(pad "1" smd roundrect
+		(at -1.1 0)
+		(size 0.8 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "71707780-fa1d-58db-b12c-7be830084709")
+	)
+	(pad "2" smd roundrect
+		(at 1.1 0)
+		(size 0.8 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "cc6badaa-7996-5639-a8ce-cd59824816ee")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,143 @@
+(footprint "Ring_Electrode_Pad_5x3mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Skin electrode: one exposed 5 x 3 mm copper pad (coupon area variant)")
+	(tags "electrode ecg eda skin")
+	(property "Reference" "REF**"
+		(at 0 -2.35 0)
+		(layer "F.SilkS")
+		(uuid "24639ceb-36a2-5d29-ba90-d9c7a02ab1c8")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "Ring_Electrode_Pad_5x3mm"
+		(at 0 2.35 0)
+		(layer "F.Fab")
+		(uuid "0f7c3730-95e9-5515-940d-94c3bd60e9db")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cb5589d6-1534-5b28-ba7f-deb3f8234086")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Description" "Skin electrode: one exposed 5 x 3 mm copper pad (coupon area variant)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f5ed8f45-fac3-565c-a544-d743300e091e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -2.5 -1.5)
+		(end 2.5 -1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "82cc4877-dff5-50d9-9cce-9b475652ff75")
+	)
+	(fp_line
+		(start 2.5 -1.5)
+		(end 2.5 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4a0efe0f-0c07-5c79-bc07-1a91d7dbb86f")
+	)
+	(fp_line
+		(start 2.5 1.5)
+		(end -2.5 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8d3e5cdd-489b-5065-bbc0-68b393c05b71")
+	)
+	(fp_line
+		(start -2.5 1.5)
+		(end -2.5 -1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c5ae4ede-22e8-5f00-adfd-8191f4b64977")
+	)
+	(fp_line
+		(start -2.75 -1.75)
+		(end 2.75 -1.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bede17ba-a123-5a54-b633-093c304b1c98")
+	)
+	(fp_line
+		(start 2.75 -1.75)
+		(end 2.75 1.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "eec896d4-0cfd-51f3-be3e-7f075616d60a")
+	)
+	(fp_line
+		(start 2.75 1.75)
+		(end -2.75 1.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6428f3a5-7cb6-5cc9-a8db-c2582adbaa4f")
+	)
+	(fp_line
+		(start -2.75 1.75)
+		(end -2.75 -1.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7ba9c3fe-383d-5e75-bf3b-0d7ae3aa68d8")
+	)
+	(pad "1" smd roundrect
+		(at 0 0)
+		(size 5 3)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "41348c81-49ac-5e23-9781-e5371a4b6d79")
+	)
+	(embedded_fonts no)
+)

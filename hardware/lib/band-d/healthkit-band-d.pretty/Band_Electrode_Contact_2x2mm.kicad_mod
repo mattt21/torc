@@ -1,0 +1,143 @@
+(footprint "Band_Electrode_Contact_2x2mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "ENIG contact pad (2.0 x 2.0 mm) for top-bezel touch electrode E3; no paste")
+	(tags "electrode contact ecg eda")
+	(property "Reference" "REF**"
+		(at 0 -1.85 0)
+		(layer "F.SilkS")
+		(uuid "68534114-de0e-5600-9515-3f3385352cb5")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "Band_Electrode_Contact_2x2mm"
+		(at 0 1.85 0)
+		(layer "F.Fab")
+		(uuid "82fe649b-a585-5d97-895d-94ea498fbb36")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6c938111-57e6-5f58-93bf-dde719952b6e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Description" "ENIG contact pad (2.0 x 2.0 mm) for top-bezel touch electrode E3; no paste"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "db998019-f3bd-5e47-98a3-5b3034176e90")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1 -1)
+		(end 1 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8f97ec28-01ef-521f-8242-8a9b1244798e")
+	)
+	(fp_line
+		(start 1 -1)
+		(end 1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "709f93be-658b-543a-884e-80b9feb10266")
+	)
+	(fp_line
+		(start 1 1)
+		(end -1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4cdf89b9-c1a1-5c37-8f7e-0de9fbf7c552")
+	)
+	(fp_line
+		(start -1 1)
+		(end -1 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3f116caf-0349-5d73-807e-0333a5f20b51")
+	)
+	(fp_line
+		(start -1.25 -1.25)
+		(end 1.25 -1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c50b3848-36e0-5d00-ad08-75166a61622b")
+	)
+	(fp_line
+		(start 1.25 -1.25)
+		(end 1.25 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "55bf0533-6e52-5455-95d0-814eb01c5a68")
+	)
+	(fp_line
+		(start 1.25 1.25)
+		(end -1.25 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6a16adbc-5906-5551-b131-5f4c6f05d903")
+	)
+	(fp_line
+		(start -1.25 1.25)
+		(end -1.25 -1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2938453e-1750-5f2a-b3f1-7f528360f478")
+	)
+	(pad "1" smd roundrect
+		(at 0 0)
+		(size 2 2)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "fd9930dc-2683-5dcf-b148-d6c5f5d0a869")
+	)
+	(embedded_fonts no)
+)

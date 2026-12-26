@@ -1,0 +1,122 @@
+/*
+ * nRF54L15 DK with Band Rev D evaluation kits jumpered to the pod's pins.
+ * Applied automatically for board nrf54l15dk/nrf54l15/cpuapp.
+ *
+ * Removes DK peripherals that collide with Band Rev D pins, then pulls in
+ * the exact same peripheral description as the Rev D pod board.
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/* DK console is uart20 on P1.04-P1.07 (VCOM1). Band Rev D uses uart30 on
+ * P0.00/P0.01 (VCOM0) and assigns P1.04 (PMIC_INT), P1.05 (AFE_CS_N),
+ * P1.06 (AFE_INT), and P1.07 (I2C_SDA).
+ */
+&uart20 {
+	status = "disabled";
+};
+
+/* Remove DK buttons/LEDs that share Band Rev D pins (PCA10156 Rev 1.0.0 Sheet 5/14):
+ * P1.13 = AFE_GPIO (button0), P1.09 = AFE_SYNC (button1),
+ * P1.08 = I2C_SCL (button2), P0.04 = VLED_EN (button3),
+ * P1.10 = AFE_MOSI / Click SDA (led1/pwm_led1), P1.14 = AFE_MISO (led3).
+ * (LED2 on P2.07 is unused by Band Rev D.)
+ */
+/ {
+	aliases {
+		/delete-property/ mcuboot-button0;
+		/delete-property/ sw0;
+		/delete-property/ sw1;
+		/delete-property/ sw2;
+		/delete-property/ sw3;
+		/delete-property/ led1;
+		/delete-property/ led3;
+		/delete-property/ pwm-led0;
+	};
+};
+
+/delete-node/ &button0;
+/delete-node/ &button1;
+/delete-node/ &button2;
+/delete-node/ &button3;
+/delete-node/ &led1;
+/delete-node/ &led3;
+/delete-node/ &pwm_led1;
+
+&pwm20 {
+	status = "disabled";
+};
+
+/* DK's own MX25R64 NOR flash sits on the pod's flash SPI pins (P2.01/02/04/05). */
+/delete-node/ &mx25r64;
+
+#include <healthkit/band_d_common.dtsi>
+
+/* The bench setup uses an nPM1304-EK, NOT an nPM1300!
+ * Override the pod's nPM1300 nodes with nPM1304 bindings so Zephyr's npm13xx_charger
+ * driver writes nPM1304 register encodings (VTERM code 6 = 4.20 V, warm code 4 = 4.10 V,
+ * 1-byte ISET 128 = 64 mA, fixed 125 mA discharge limit) rather than nPM1300 codes
+ * (where 8 / 6 would mean 4.30 V / 4.20 V on an nPM1304!).
+ */
+&npm1300_pmic {
+	compatible = "nordic,npm1304";
+};
+
+&npm1300_regulators {
+	compatible = "nordic,npm1304-regulator";
+};
+
+&npm1300_charger {
+	compatible = "nordic,npm1304-charger";
+	dischg-limit-microamp = <125000>;
+};
+
+/* On the DK + eval kits without the pod's R104/R105 pull-ups, enable internal
+ * pull-ups on Bus A so bring-up works cleanly with breakout wires.
+ */
+&band_i2c21_default {
+	group1 {
+		bias-pull-up;
+	};
+};
+
+/* MIKROE-6851 Life Metrics Click ties AS7058A CSXN high (R11 10k -> I2C-only at
+ * 0x55) and exposes SCL/SDA on mikroBUS (wired to DK P1.11 / P1.10 per
+ * KIT_WIRING.md Stage 2, sharing peripheral instance 22 with SPIM22).
+ * Disable SPIM22 on the kits target and switch instance 22 to TWIM22 (I2C).
+ * The Rev D pod keeps SPIM22 (SPI) untouched.
+ */
+&pinctrl {
+	band_i2c22_click_default: band_i2c22_click_default {
+		group1 {
+			psels = <NRF_PSEL(TWIM_SCL, 1, 11)>,
+				<NRF_PSEL(TWIM_SDA, 1, 10)>;
+		};
+	};
+
+	band_i2c22_click_sleep: band_i2c22_click_sleep {
+		group1 {
+			psels = <NRF_PSEL(TWIM_SCL, 1, 11)>,
+				<NRF_PSEL(TWIM_SDA, 1, 10)>;
+			low-power-enable;
+		};
+	};
+};
+
+&spi22 {
+	status = "disabled";
+};
+
+&i2c22 {
+	status = "okay";
+	clock-frequency = <I2C_BITRATE_STANDARD>;
+	pinctrl-0 = <&band_i2c22_click_default>;
+	pinctrl-1 = <&band_i2c22_click_sleep>;
+	pinctrl-names = "default", "sleep";
+
+	as7058_click: as7058@55 {
+		compatible = "ams,as7058-i2c";
+		reg = <0x55>;
+		int-gpios = <&gpio1 6 GPIO_ACTIVE_LOW>;
+	};
+};

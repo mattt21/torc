@@ -1,0 +1,150 @@
+(footprint "Epson_FC1610BN_1.6x1.0mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Abracon ABS05 / Epson FC1610BN 32.768 kHz tuning-fork crystal, 1.6 x 1.0 x 0.5 mm")
+	(tags "crystal 32.768khz abs05 fc1610bn")
+	(property "Reference" "REF**"
+		(at 0 -1.35 0)
+		(layer "F.SilkS")
+		(uuid "74c945da-3728-5780-819b-5205ad8d52de")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "Epson_FC1610BN_1.6x1.0mm"
+		(at 0 1.35 0)
+		(layer "F.Fab")
+		(uuid "b3355e99-74a3-509a-905a-d32a0350a070")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" "https://abracon.com/Resonators/ABS05.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6116933e-3b26-545b-8240-921937dbd716")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Description" "Abracon ABS05 / Epson FC1610BN 32.768 kHz tuning-fork crystal, 1.6 x 1.0 x 0.5 mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0c8bc18c-1b41-5013-aeeb-cc9c207fef89")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.8 -0.5)
+		(end 0.8 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8027da99-f08e-5584-adf7-0a0ae7780f22")
+	)
+	(fp_line
+		(start 0.8 -0.5)
+		(end 0.8 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8ab49be9-5e93-502d-81fc-4036924780a6")
+	)
+	(fp_line
+		(start 0.8 0.5)
+		(end -0.8 0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b80c756b-69a7-50df-a5b0-6156a3597018")
+	)
+	(fp_line
+		(start -0.8 0.5)
+		(end -0.8 -0.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6a96eb92-2620-5de9-af7c-8669efc8ba06")
+	)
+	(fp_line
+		(start -1.05 -0.75)
+		(end 1.05 -0.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6de7a3ee-7159-5830-a290-d415fbd065fa")
+	)
+	(fp_line
+		(start 1.05 -0.75)
+		(end 1.05 0.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0d476d81-61fe-53dd-a939-a1ff1e630f1d")
+	)
+	(fp_line
+		(start 1.05 0.75)
+		(end -1.05 0.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0dbfaa4c-c5a6-5b93-9fbb-8a328fba113d")
+	)
+	(fp_line
+		(start -1.05 0.75)
+		(end -1.05 -0.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "482af2a4-e50a-550e-9212-d3b0b54f95bf")
+	)
+	(pad "1" smd roundrect
+		(at -0.55 0)
+		(size 0.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "8f253da0-540f-581f-8651-067b38a0bb2b")
+	)
+	(pad "2" smd roundrect
+		(at 0.55 0)
+		(size 0.5 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "c6f70941-26cb-542b-bffe-a56652007784")
+	)
+	(embedded_fonts no)
+)

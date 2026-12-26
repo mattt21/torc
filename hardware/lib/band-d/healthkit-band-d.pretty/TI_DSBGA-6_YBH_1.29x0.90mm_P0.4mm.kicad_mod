@@ -1,0 +1,189 @@
+(footprint "TI_DSBGA-6_YBH_1.29x0.90mm_P0.4mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "TI DSBGA-6 YBH0006-C03, 0.90x1.29x0.40 mm max, 0.4 mm pitch (TPS612994YBHR SLVSGS9G pp. 35-37)")
+	(tags "tps612994 dsbga ybh0006")
+	(property "Reference" "REF**"
+		(at 0 -1.5 0)
+		(layer "F.SilkS")
+		(uuid "4567f4c8-ab04-5e0d-a821-7a737504d4f1")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "TI_DSBGA-6_YBH_1.29x0.90mm_P0.4mm"
+		(at 0 1.5 0)
+		(layer "F.Fab")
+		(uuid "1e0229fe-0455-54bf-8b16-88921445b699")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps61299.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "afbdb604-af8f-5b2e-a587-c576f7dcebea")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Description" "TI DSBGA-6 YBH0006-C03, 0.90x1.29x0.40 mm max, 0.4 mm pitch (TPS612994YBHR SLVSGS9G pp. 35-37)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "747224e0-8796-522c-a116-aed2071f51b3")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.45 -0.644)
+		(end 0.45 -0.644)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cdcb32a4-3828-51f9-af04-2540e052afdc")
+	)
+	(fp_line
+		(start 0.45 -0.644)
+		(end 0.45 0.644)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8ac19405-8d0d-599c-8352-1df2a7055c14")
+	)
+	(fp_line
+		(start 0.45 0.644)
+		(end -0.45 0.644)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "161b3a1c-19c7-5fed-82c7-e1e80d05e2c9")
+	)
+	(fp_line
+		(start -0.45 0.644)
+		(end -0.45 -0.644)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e72c1658-9b31-5661-a1ac-e9eb7080efda")
+	)
+	(fp_line
+		(start -0.7 -0.9)
+		(end 0.7 -0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8f8a8a45-fe6b-585a-b79c-2912530c3534")
+	)
+	(fp_line
+		(start 0.7 -0.9)
+		(end 0.7 0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "87c0e4ec-1351-540a-8863-6ef58bb07fa6")
+	)
+	(fp_line
+		(start 0.7 0.9)
+		(end -0.7 0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "008d14ff-1dd1-5ec0-bf94-929a6e330846")
+	)
+	(fp_line
+		(start -0.7 0.9)
+		(end -0.7 -0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1cc79059-eb92-579b-8b35-83551ebe13ff")
+	)
+	(fp_circle
+		(center -0.6 -0.8)
+		(end -0.52 -0.8)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "08d12241-50b2-5429-8672-cbcce1719fee")
+	)
+	(pad "A1" smd circle
+		(at -0.2 -0.4)
+		(size 0.2 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.035)
+		(uuid "16450fc1-bf72-582f-90ba-a3f7803660a0")
+	)
+	(pad "A2" smd circle
+		(at 0.2 -0.4)
+		(size 0.2 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.035)
+		(uuid "94088fde-f78c-55bd-8a80-8b777df17221")
+	)
+	(pad "B1" smd circle
+		(at -0.2 0)
+		(size 0.2 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.035)
+		(uuid "805b9191-3dd9-54f8-9399-c5bd6ce4e469")
+	)
+	(pad "B2" smd circle
+		(at 0.2 0)
+		(size 0.2 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.035)
+		(uuid "9535ba55-e06c-59c6-86e8-9c75c599d370")
+	)
+	(pad "C1" smd circle
+		(at -0.2 0.4)
+		(size 0.2 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.035)
+		(uuid "3c38354c-d5eb-5dda-8d39-f24b82a66681")
+	)
+	(pad "C2" smd circle
+		(at 0.2 0.4)
+		(size 0.2 0.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.035)
+		(uuid "bc4c8a00-bfbe-5a0f-aa0f-b512a0ff810e")
+	)
+	(embedded_fonts no)
+)

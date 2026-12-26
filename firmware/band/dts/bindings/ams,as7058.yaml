@@ -1,0 +1,20 @@
+# Local binding: there is no AS7058 driver in Zephyr / nRF Connect SDK.
+# Band Rev D wires AS7058A on dedicated SPIM22 (up to 8 MHz on Port 1, CPOL=1 CPHA=0).
+# SPDX-License-Identifier: Apache-2.0
+
+description: ams OSRAM AS7058 / AS7058A vital-sign analog front end (SPI mode)
+
+compatible: "ams,as7058"
+
+include: spi-device.yaml
+
+properties:
+  int-gpios:
+    type: phandle-array
+    description: Host pin connected to the AS7058 INT output.
+  sync-gpios:
+    type: phandle-array
+    description: Host pin connected to AS7058 EXTCLK_SYNC.
+  gpio-gpios:
+    type: phandle-array
+    description: Host pin connected to AS7058 GPIO.

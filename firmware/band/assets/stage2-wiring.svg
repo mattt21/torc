@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 760" width="1160" height="760" role="img" aria-label="Stage 2 Wiring: Full Bench Stack @ 3.0 V + Split PPK2 &amp; Logic Analyzer Guide">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1158" height="758" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="2" y="2" width="1156" height="68" rx="13" fill="#0F172A"/>
+  <rect x="2" y="50" width="1156" height="20" fill="#0F172A"/>
+  <text x="26" y="34" class="sans" font-size="20" font-weight="700" fill="#FFFFFF">Stage 2 Wiring: Full Bench Stack @ 3.0 V + Split PPK2 &amp; Logic Analyzer Guide</text>
+  <text x="26" y="56" class="sans" font-size="12.5" fill="#CBD5E1">Power OFF First · Switch EK P14 &amp; P18 to VOUT2 (3.0 V) · Click +5V from DK P5V0 ONLY (NEVER EK P6 VBUSOUT)</text>
+
+  <!-- 3 Changes Banner -->
+  <rect x="24" y="82" width="1112" height="36" rx="9" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.8"/>
+  <text x="580" y="104" text-anchor="middle" class="sans" font-size="11.3" font-weight="700" fill="#9A3412">3 CHANGES FROM STAGE 1 (POWER OFF):   <tspan class="mono">① P14 → VSET2–RSET2 (3.0V)</tspan>  ·  <tspan class="mono">② P18 → VDDIO–VOUT2 (3.0V)</tspan>  ·  <tspan class="mono">③ Move DK &amp; ACC to P5 VOUT2 + add Click (DK P5V0)</tspan></text>
+
+  <!-- Card 1: nPM1304-EK (Left) -->
+  <rect x="24" y="150" width="258" height="284" rx="12" fill="#115E59" stroke="#042F2E" stroke-width="2"/>
+  <text x="38" y="176" class="sans" font-size="14.5" font-weight="700" fill="#FFFFFF">nPM1304-EK (0x6B)</text>
+  <text x="38" y="192" class="mono" font-size="9.8" fill="#99F6E4">Powered via PPK2 (P1) or USB J4</text>
+  <rect x="38" y="201" width="230" height="21" rx="10.5" fill="#FFF7ED" stroke="#FB923C" stroke-width="1.4"/>
+  <text x="153" y="215" text-anchor="middle" class="mono" font-size="9.6" font-weight="700" fill="#9A3412">P14 = VSET2–RSET2 (3.0 V)</text>
+  <rect x="38" y="228" width="230" height="21" rx="10.5" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.4"/>
+  <text x="153" y="242" text-anchor="middle" class="mono" font-size="9.6" font-weight="700" fill="#991B1B">P18 = VDDIO–VOUT2 (3.0 V)</text>
+  <text x="38" y="266" class="sans" font-size="9.5" fill="#CCFBF1">J5 off · P3 2–3 · SW5 middle · P17 off</text>
+  <rect x="38" y="274" width="230" height="20" rx="5" fill="#450A0A" stroke="#F87171" stroke-width="1.2"/>
+  <text x="153" y="287.5" text-anchor="middle" class="sans" font-size="8.8" font-weight="700" fill="#FCA5A5">NEVER power +5V from EK P6 VBUSOUT</text>
+  <text x="270" y="316" text-anchor="end" class="mono" font-size="10.2" font-weight="700" fill="#FFFFFF">P5 VOUT2 (3.0 V)</text>
+  <text x="270" y="348" text-anchor="end" class="mono" font-size="10.2" font-weight="700" fill="#FFFFFF">P5 GND</text>
+  <text x="270" y="380" text-anchor="end" class="mono" font-size="10.2" font-weight="700" fill="#FFFFFF">P11.2/1 SCL/SDA</text>
+  <text x="270" y="412" text-anchor="end" class="mono" font-size="10.2" font-weight="700" fill="#FFFFFF">P12.1 PMIC_INT</text>
+
+  <!-- Card 2: nRF54L15-DK (Center) -->
+  <rect x="376" y="150" width="332" height="284" rx="12" fill="#0F4C5C" stroke="#083344" stroke-width="2"/>
+  <text x="542" y="176" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#FFFFFF">Nordic nRF54L15-DK</text>
+  <text x="542" y="192" text-anchor="middle" class="mono" font-size="9.8" fill="#BAE6FD">P6 JP1 REMOVED · 3.0 V on P6 Pin 2 · VCOM1 OFF</text>
+
+  <!-- DK Left Box: Power + Bus A from EK -->
+  <rect x="388" y="204" width="148" height="218" rx="8" fill="#082F49" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="396" y="222" class="sans" font-size="9.4" font-weight="700" fill="#7DD3FC">FROM EK (3.0 V)</text>
+  <text x="396" y="256" class="mono" font-size="10" font-weight="700" fill="#86EFAC">P6 Pin 2 (nRF54)</text>
+  <text x="396" y="294" class="mono" font-size="10" font-weight="700" fill="#FFFFFF">GND</text>
+  <text x="396" y="332" class="mono" font-size="10" font-weight="700" fill="#FFFFFF">P1.08/07 Bus A</text>
+  <text x="396" y="370" class="mono" font-size="10" font-weight="700" fill="#FFFFFF">P1.04 PMIC_INT</text>
+  <text x="396" y="406" class="sans" font-size="8.8" fill="#94A3B8">USB J3 ON first</text>
+
+  <!-- DK Right Box: To ACC + Click -->
+  <rect x="548" y="204" width="148" height="218" rx="8" fill="#082F49" stroke="#22C55E" stroke-width="1.2"/>
+  <text x="556" y="222" class="sans" font-size="9.4" font-weight="700" fill="#86EFAC">TO ACC &amp; CLICK</text>
+  <text x="688" y="244" text-anchor="end" class="mono" font-size="9.8" font-weight="700" fill="#93C5FD">P1.08/07 Bus A</text>
+  <text x="688" y="268" text-anchor="end" class="mono" font-size="9.8" font-weight="700" fill="#D8B4FE">P0.03 ACC_INT1</text>
+  <line x1="556" y1="284" x2="688" y2="284" stroke="#1E3A5F" stroke-width="1.2"/>
+  <text x="688" y="314" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#FFFFFF">P1.11 SCL</text>
+  <text x="688" y="344" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#FFFFFF">P1.10 SDA</text>
+  <text x="688" y="374" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#FFFFFF">P1.06 AFE_INT</text>
+  <text x="688" y="406" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#FCA5A5">P5V0 (+5V)</text>
+
+  <!-- Card 3: EVAL-ADXL367Z (Top Right) -->
+  <rect x="816" y="150" width="320" height="128" rx="12" fill="#166534" stroke="#052E16" stroke-width="2"/>
+  <text x="836" y="173" class="sans" font-size="13.8" font-weight="700" fill="#FFFFFF">EVAL-ADXL367Z (Bus A · 0x1D)</text>
+  <text x="836" y="196" class="mono" font-size="9.8" fill="#FDE68A">P1.1/2 VS+VDDIO ← VOUT2 (3.0 V)</text>
+  <text x="836" y="218" class="mono" font-size="9.8" fill="#E2E8F0">P2.1/2/4 GND+SCLK+ASEL ← GND</text>
+  <text x="836" y="242" class="mono" font-size="9.8" fill="#BFDBFE">P2.5/3 SCL/SDA ↔ Bus A (P1.08/07)</text>
+  <text x="836" y="266" class="mono" font-size="9.8" fill="#E9D5FF">P1.5 INT1 → DK P0.03 (ACC_INT1)</text>
+
+  <!-- Card 4: MIKROE-6851 Click (Bottom Right) -->
+  <rect x="816" y="290" width="320" height="144" rx="12" fill="#1E293B" stroke="#0F172A" stroke-width="2"/>
+  <rect x="818" y="292" width="316" height="6" rx="3" fill="#DC2626"/>
+  <text x="836" y="315" class="sans" font-size="13.8" font-weight="700" fill="#FFFFFF">MIKROE-6851 Click (TWIM22 · 0x55)</text>
+  <text x="836" y="335" class="mono" font-size="9.7" fill="#FDBA74">3.3V ← EK P5 VOUT2 (3.0 V, JP1=3V3)</text>
+  <text x="836" y="354" class="mono" font-size="9.7" fill="#93C5FD">SCL  ← DK P1.11</text>
+  <text x="836" y="373" class="mono" font-size="9.7" fill="#86EFAC">SDA  ← DK P1.10</text>
+  <text x="836" y="392" class="mono" font-size="9.7" fill="#D8B4FE">IT1  ← DK P1.06 (INT slot, IRQ)</text>
+  <text x="836" y="411" class="mono" font-size="9.7" font-weight="700" fill="#FCA5A5">+5V  ← DK P5V0 ONLY (REQUIRED)</text>
+  <text x="836" y="427" class="mono" font-size="9.7" fill="#CBD5E1">GND  ← EK P5 GND (common ground)</text>
+
+  <!-- ==================== WIRES (ALL CLEAN, ZERO COLLISIONS!) ==================== -->
+  <!-- 1. Orange +3.0V Rail (VOUT2): EK P5 (282,312) -> DK P6 Pin 2 (376,252) & top rail (y=136) -> ACC (816,192) & Click (816,331) -->
+  <path d="M 282 312 L 316 312 L 316 252 L 376 252" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 282 312 L 316 312 L 316 252 L 376 252" fill="none" stroke="#EA580C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 316 252 L 316 135 L 732 135 L 732 192 L 816 192" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 316 252 L 316 135 L 732 135 L 732 192 L 816 192" fill="none" stroke="#EA580C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 732 192 L 732 331 L 816 331" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 732 192 L 732 331 L 816 331" fill="none" stroke="#EA580C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="316" cy="252" r="4" fill="#EA580C"/>
+  <circle cx="732" cy="192" r="4" fill="#EA580C"/>
+  <rect x="476" y="125" width="136" height="19" rx="9.5" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.4"/>
+  <text x="544" y="138" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#9A3412">+3.0 V Rail (VOUT2)</text>
+
+  <!-- 2. Black GND Rail: EK P5 GND (282,344) -> DK GND (376,290) & bottom rail (y=446) -> Click GND (816,423) & ACC GND (816,214) -->
+  <path d="M 282 344 L 332 344 L 332 290 L 376 290" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 282 344 L 332 344 L 332 290 L 376 290" fill="none" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 332 344 L 332 446 L 748 446 L 748 214 L 816 214" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 332 344 L 332 446 L 748 446 L 748 214 L 816 214" fill="none" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 748 423 L 816 423" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round"/>
+  <path d="M 748 423 L 816 423" fill="none" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="332" cy="344" r="4" fill="#1E293B"/>
+  <circle cx="748" cy="423" r="4" fill="#1E293B"/>
+  <rect x="492" y="437" width="104" height="18" rx="9" fill="#F1F5F9" stroke="#334155" stroke-width="1.2"/>
+  <text x="544" y="449.5" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#0F172A">Common GND</text>
+
+  <!-- 3. Blue Bus A (SCL/SDA): EK P11 (282,376) -> DK P1.08/07 (376,328); AND DK right (708,240) -> ACC (816,238) -->
+  <path d="M 282 376 L 348 376 L 348 328 L 376 328" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 282 376 L 348 376 L 348 328 L 376 328" fill="none" stroke="#2563EB" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 708 240 L 816 240" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round"/>
+  <path d="M 708 240 L 816 240" fill="none" stroke="#2563EB" stroke-width="3.2" stroke-linecap="round"/>
+  <rect x="758" y="231" width="44" height="17" rx="8.5" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.3"/>
+  <text x="780" y="242.5" text-anchor="middle" class="mono" font-size="8.6" font-weight="700" fill="#1E40AF">Bus A</text>
+
+  <!-- 4. Purple Dashed PMIC_INT: EK P12.1 (282,408) -> DK P1.04 (376,366) -->
+  <path d="M 282 408 L 362 408 L 362 366 L 376 366" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 282 408 L 362 408 L 362 366 L 376 366" fill="none" stroke="#7C3AED" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3"/>
+
+  <!-- 5. Purple Dashed ACC_INT1: ACC P1.5 (816,264) -> DK P0.03 (708,264) -->
+  <path d="M 708 264 L 816 264" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round"/>
+  <path d="M 708 264 L 816 264" fill="none" stroke="#9333EA" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="5 3"/>
+
+  <!-- 6. Click TWIM22 + INT + +5V (4 neatly separated tracks in x=764..796, entering Click left edge at y=350,369,388,407) -->
+  <!-- SCL (blue) -->
+  <path d="M 708 310 L 796 310 L 796 350 L 816 350" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 708 310 L 796 310 L 796 350 L 816 350" fill="none" stroke="#2563EB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- SDA (green) -->
+  <path d="M 708 340 L 784 340 L 784 369 L 816 369" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 708 340 L 784 340 L 784 369 L 816 369" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- INT (purple dashed) -->
+  <path d="M 708 370 L 772 370 L 772 388 L 816 388" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 708 370 L 772 370 L 772 388 L 816 388" fill="none" stroke="#7C3AED" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 3"/>
+  <!-- +5V (red — Wire 19 from DK P5V0 ONLY!) -->
+  <path d="M 708 402 L 760 402 L 760 407 L 816 407" fill="none" stroke="#FFFFFF" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 708 402 L 760 402 L 760 407 L 816 407" fill="none" stroke="#DC2626" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- All Pin Dots (cleanly on board borders) -->
+  <circle cx="282" cy="312" r="4.5" fill="#EA580C" stroke="#0F172A" stroke-width="1.3"/>
+  <circle cx="282" cy="344" r="4.5" fill="#1E293B" stroke="#0F172A" stroke-width="1.3"/>
+  <circle cx="282" cy="376" r="4.5" fill="#2563EB" stroke="#0F172A" stroke-width="1.3"/>
+  <circle cx="282" cy="408" r="4.5" fill="#7C3AED" stroke="#0F172A" stroke-width="1.3"/>
+
+  <circle cx="376" cy="252" r="4.5" fill="#EA580C" stroke="#0F172A" stroke-width="1.3"/>
+  <circle cx="376" cy="290" r="4.5" fill="#1E293B" stroke="#0F172A" stroke-width="1.3"/>
+  <circle cx="376" cy="328" r="4.5" fill="#2563EB" stroke="#0F172A" stroke-width="1.3"/>
+  <circle cx="376" cy="366" r="4.5" fill="#7C3AED" stroke="#0F172A" stroke-width="1.3"/>
+
+  <circle cx="708" cy="240" r="4.5" fill="#2563EB" stroke="#0F172A" stroke-width="1.3"/>
+  <circle cx="708" cy="264" r="4.5" fill="#9333EA" stroke="#0F172A" stroke-width="1.3"/>
+  <circle cx="708" cy="310" r="4.5" fill="#2563EB" stroke="#0F172A" stroke-width="1.3"/>
+  <circle cx="708" cy="340" r="4.5" fill="#059669" stroke="#0F172A" stroke-width="1.3"/>
+  <circle cx="708" cy="370" r="4.5" fill="#7C3AED" stroke="#0F172A" stroke-width="1.3"/>
+  <circle cx="708" cy="402" r="4.5" fill="#DC2626" stroke="#0F172A" stroke-width="1.3"/>
+
+  <circle cx="816" cy="192" r="4.5" fill="#EA580C" stroke="#0F172A" stroke-width="1.3"/>
+  <circle cx="816" cy="214" r="4.5" fill="#1E293B" stroke="#0F172A" stroke-width="1.3"/>
+  <circle cx="816" cy="240" r="4.5" fill="#2563EB" stroke="#0F172A" stroke-width="1.3"/>
+  <circle cx="816" cy="264" r="4.5" fill="#9333EA" stroke="#0F172A" stroke-width="1.3"/>
+
+  <circle cx="816" cy="331" r="4.5" fill="#EA580C" stroke="#0F172A" stroke-width="1.3"/>
+  <circle cx="816" cy="350" r="4.5" fill="#2563EB" stroke="#0F172A" stroke-width="1.3"/>
+  <circle cx="816" cy="369" r="4.5" fill="#059669" stroke="#0F172A" stroke-width="1.3"/>
+  <circle cx="816" cy="388" r="4.5" fill="#7C3AED" stroke="#0F172A" stroke-width="1.3"/>
+  <circle cx="816" cy="407" r="4.5" fill="#DC2626" stroke="#0F172A" stroke-width="1.3"/>
+  <circle cx="816" cy="423" r="4.5" fill="#1E293B" stroke="#0F172A" stroke-width="1.3"/>
+
+  <!-- Stage 2 Flash Banner -->
+  <rect x="24" y="464" width="1112" height="34" rx="8" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="40" y="485" class="mono" font-size="10.8" font-weight="700" fill="#1E40AF">STAGE 2 FLASH: $NCS/.venv/bin/west flash -d /tmp/band-build-dk  →  Banner: "DK Stage 2 full kits" · Bus A + Multi-LED + IRQs PASS</text>
+
+  <!-- Bottom Left: PPK2 Split Power Accounting Guide (EXPLICIT POLYGON ARROWHEADS!) -->
+  <rect x="24" y="510" width="602" height="232" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.8"/>
+  <text x="42" y="534" class="sans" font-size="13.8" font-weight="700" fill="#0F172A">nRF-PPK2 Split Power Accounting in Stage 2 (BOTH Measurements Needed)</text>
+
+  <!-- Mode A: Source Meter -->
+  <rect x="40" y="546" width="570" height="84" rx="8" fill="#FFF1F2" stroke="#FB7185" stroke-width="1.4"/>
+  <text x="52" y="564" class="sans" font-size="11" font-weight="700" fill="#9F1239">Mode A — Source Meter on EK P1 (System ONLY — Misses Click LEDs)</text>
+  <rect x="52" y="572" width="128" height="26" rx="13" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.5"/>
+  <text x="116" y="588.5" text-anchor="middle" class="sans" font-size="9.6" font-weight="700" fill="#075985">PPK2 (3.75 V OUT)</text>
+  <line x1="182" y1="585" x2="228" y2="585" stroke="#BE123C" stroke-width="2.6"/>
+  <polygon points="236,585 225,579.5 225,590.5" fill="#BE123C"/>
+  <rect x="240" y="572" width="154" height="26" rx="13" fill="#ECFDF5" stroke="#14B8A6" stroke-width="1.5"/>
+  <text x="317" y="588.5" text-anchor="middle" class="mono" font-size="9.4" font-weight="700" fill="#115E59">EK P1.3 VBAT / P1.5 GND</text>
+  <text x="404" y="583" class="sans" font-size="9.5" fill="#881337">No cell, no J4 USB,</text>
+  <text x="404" y="596" class="sans" font-size="9.5" fill="#881337">remove P17 LEDs</text>
+  <text x="52" y="618" class="sans" font-size="9.6" font-weight="700" fill="#991B1B">⚠ Measures 0 µA of SFH 7074 LED current (U9 LDO draws from Wire 19 +5V, not EK VOUT2)</text>
+
+  <!-- Mode B: Ampere Meter on Wire 19 -->
+  <rect x="40" y="640" width="570" height="88" rx="8" fill="#EFF6FF" stroke="#60A5FA" stroke-width="1.4"/>
+  <text x="52" y="658" class="sans" font-size="11" font-weight="700" fill="#1E40AF">Mode B — Ampere Meter In-Series on Wire 19 (Measures Click LEDs)</text>
+  <rect x="52" y="666" width="114" height="26" rx="13" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="109" y="682.5" text-anchor="middle" class="mono" font-size="9.6" font-weight="700" fill="#991B1B">DK P5V0 (+5V)</text>
+  <line x1="168" y1="679" x2="198" y2="679" stroke="#DC2626" stroke-width="2.4"/>
+  <polygon points="206,679 196,674 196,684" fill="#DC2626"/>
+  <rect x="210" y="666" width="122" height="26" rx="13" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.5"/>
+  <text x="271" y="682.5" text-anchor="middle" class="mono" font-size="9.6" font-weight="700" fill="#075985">PPK2 VIN → VOUT</text>
+  <line x1="334" y1="679" x2="364" y2="679" stroke="#DC2626" stroke-width="2.4"/>
+  <polygon points="372,679 362,674 362,684" fill="#DC2626"/>
+  <rect x="376" y="666" width="100" height="26" rx="13" fill="#1E293B" stroke="#0F172A" stroke-width="1.5"/>
+  <text x="426" y="682.5" text-anchor="middle" class="mono" font-size="9.6" font-weight="700" fill="#FCA5A5">Click +5V</text>
+  <text x="486" y="677" class="sans" font-size="9.4" fill="#1E3A8A">Share GND</text>
+  <text x="486" y="690" class="sans" font-size="9.4" fill="#1E3A8A">(Or on Wire 1/14)</text>
+  <text x="52" y="713" class="sans" font-size="9.4" fill="#1E3A8A"><tspan font-weight="700">Pod LED Battery Equiv:</tspan> I_BAT_LED ≈ I_LED × (4.5V / 3.7V) / 0.88  +  Mode A system avg vs. 367 µA budget.</text>
+
+  <!-- Bottom Right: Logic Analyzer Guide -->
+  <rect x="642" y="510" width="494" height="232" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.8"/>
+  <text x="660" y="534" class="sans" font-size="13.8" font-weight="700" fill="#0F172A">Debugging I²C / SPI Wires — Which Tool at Which Voltage?</text>
+
+  <rect x="658" y="546" width="462" height="84" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.4"/>
+  <text x="670" y="565" class="sans" font-size="11" font-weight="700" fill="#0F172A">Low-cost 24 MHz 8-Ch Logic Analyzer (CY7C68013A · V_IH ≈ 2.0 V)</text>
+  <rect x="670" y="574" width="194" height="25" rx="12.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="767" y="590" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#065F46">✓ 3.0 V (Stages 0 &amp; 2): WORKS</text>
+  <rect x="874" y="574" width="234" height="25" rx="12.5" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.5"/>
+  <text x="991" y="590" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#991B1B">✗ 1.8 V (Stage 1 / EVT0): UNRELIABLE</text>
+  <text x="670" y="618" class="sans" font-size="9.2" fill="#475569">Works with sigrok-cli and PulseView.</text>
+
+  <rect x="658" y="640" width="462" height="88" rx="8" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.4"/>
+  <text x="670" y="659" class="sans" font-size="11" font-weight="700" fill="#075985">nRF-PPK2 8-Ch Digital Port (VCC reference 1.6–5.5 V)</text>
+  <rect x="670" y="669" width="210" height="25" rx="12.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="775" y="685" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#065F46">✓ 1.8 V &amp; 3.0 V BOTH SUPPORTED</text>
+  <text x="890" y="679" class="sans" font-size="9.5" fill="#475569">Wire target 1.8 V rail to PPK2</text>
+  <text x="890" y="693" class="sans" font-size="9.5" fill="#475569">logic VCC pin to scale threshold.</text>
+  <text x="670" y="715" class="sans" font-size="9.2" fill="#0369A1">Time-aligns GPIO/IRQ toggles directly on the live µA–mA current trace</text>
+</svg>

@@ -1,0 +1,183 @@
+(footprint "TI_DSBGA-6_YBG_1.49x0.95mm_P0.4mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "TI DSBGA-6 YBG0006, 0.95 x 1.488 mm, 0.4 mm pitch, 0.525 mm max (TMP119)")
+	(tags "tmp119 dsbga ybg")
+	(property "Reference" "REF**"
+		(at 0 -1.55 0)
+		(layer "F.SilkS")
+		(uuid "18cee24b-290f-57b5-890a-ec34912212be")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "TI_DSBGA-6_YBG_1.49x0.95mm_P0.4mm"
+		(at 0 1.55 0)
+		(layer "F.Fab")
+		(uuid "36863aa7-1da7-57f2-ade9-6eb068a5ad63")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tmp119.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1d447367-c678-5ef5-827b-acc253cf368f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Description" "TI DSBGA-6 YBG0006, 0.95 x 1.488 mm, 0.4 mm pitch, 0.525 mm max (TMP119)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d4abd592-e80c-5aca-acfc-9e31d0aacf09")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.475 -0.744)
+		(end 0.475 -0.744)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "70013a69-0205-556e-aece-e909e7d6980c")
+	)
+	(fp_line
+		(start 0.475 -0.744)
+		(end 0.475 0.744)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a3dbb8a0-a707-5611-ac45-ea16ba4bfa22")
+	)
+	(fp_line
+		(start 0.475 0.744)
+		(end -0.475 0.744)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "836dc2f4-cf49-537e-ae27-04bc5fecff42")
+	)
+	(fp_line
+		(start -0.475 0.744)
+		(end -0.475 -0.744)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3e68b2ef-89d0-5714-ad09-9a991457ac95")
+	)
+	(fp_line
+		(start -0.7 -0.95)
+		(end 0.7 -0.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ae6bd3e5-32e8-5f13-b3a1-dc07ab56fcf9")
+	)
+	(fp_line
+		(start 0.7 -0.95)
+		(end 0.7 0.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b42553db-421c-5d65-9764-bafc4731c77c")
+	)
+	(fp_line
+		(start 0.7 0.95)
+		(end -0.7 0.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "41728a6c-acfc-5953-a425-f5f2b84a9b93")
+	)
+	(fp_line
+		(start -0.7 0.95)
+		(end -0.7 -0.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0aab19a4-8dd0-5d26-9ee5-5f7d69849110")
+	)
+	(fp_circle
+		(center -0.6 -0.85)
+		(end -0.52 -0.85)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "216549c9-2926-525d-9bbf-fcd30deb66b4")
+	)
+	(pad "A1" smd circle
+		(at -0.2 -0.4)
+		(size 0.23 0.23)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0e4dd973-32cc-5bf5-9438-beadd605df0a")
+	)
+	(pad "A2" smd circle
+		(at 0.2 -0.4)
+		(size 0.23 0.23)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "744315d1-877c-53f9-92e7-0ab22c258e7d")
+	)
+	(pad "B1" smd circle
+		(at -0.2 0)
+		(size 0.23 0.23)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d7847727-a70c-5484-89f9-5b6f4bd50332")
+	)
+	(pad "B2" smd circle
+		(at 0.2 0)
+		(size 0.23 0.23)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4551d904-77fa-5440-bafe-32b28219bdb5")
+	)
+	(pad "C1" smd circle
+		(at -0.2 0.4)
+		(size 0.23 0.23)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "73ae5a13-9638-5720-8baa-5dee0b960f21")
+	)
+	(pad "C2" smd circle
+		(at 0.2 0.4)
+		(size 0.23 0.23)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "90765ac4-3d32-50d0-aa5f-2793a1560a0b")
+	)
+	(embedded_fonts no)
+)

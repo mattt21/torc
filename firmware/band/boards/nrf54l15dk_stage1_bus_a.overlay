@@ -1,0 +1,16 @@
+/*
+ * nRF54L15 DK Stage 1 Bus-A-only overlay (KIT_WIRING.md Stage 1, 1.8 V).
+ * Disables TWIM22 / as7058_click because the 3.3 V Life Metrics Click is
+ * disconnected during 1.8 V Stage 1 bench bring-up. Keeps nordic,npm1304
+ * and Bus A (nPM1304-EK + EVAL-ADXL367Z) active.
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+&as7058_click {
+	status = "disabled";
+};
+
+&i2c22 {
+	status = "disabled";
+};

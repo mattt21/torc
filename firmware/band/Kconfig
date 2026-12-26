@@ -1,0 +1,201 @@
+# Health Band (Rev D) firmware: application options.
+# SPDX-License-Identifier: Apache-2.0
+
+mainmenu "Health Band firmware"
+
+config BAND_SELFTEST_ENABLE_CHARGING
+	bool "Enable the charger after the self-test has verified its settings"
+	depends on !BAND_KITS_CLICK_ONLY
+	help
+	  Off by default: the self-test configures the PMIC charger (nPM1300 on the
+	  Rev D pod: 4.20 V normal / 4.10 V warm from +38 C, stop +42 C, 64 mA CC,
+	  200 mA discharge limit; nPM1304 on the DK + nPM1304-EK kits target:
+	  4.20 V normal code 6 / 4.10 V warm code 4, 64 mA 1-byte ISET=128, fixed
+	  125 mA discharge limit, 10 k NTC +11..+42 C) and leaves it disabled.
+	  With this option the charger is enabled at the end of the charger
+	  checks, and only if every setting read back correctly and pack
+	  voltage/temperature/error checks pass.
+
+config BAND_SELFTEST_ALLOW_UVP_RECOVERY
+	bool "Allow guarded BCHGVBATLOWCHARGE trickle recovery for PCM-tripped UVP packs (Gate 1C)"
+	depends on BAND_SELFTEST_ENABLE_CHARGING && !BAND_TARGET_KITS
+	default n
+	help
+	  Off by default so no-pack (0 V) bench runs stay blocked and
+	  BCHGVBATLOWCHARGE (0x03:0x50) remains strictly 0. When enabled on the
+	  Rev D pod for Gate 1C (Renata pack in PCM UVP <=2.80 V reading ~0 V),
+	  firmware arms BCHGVBATLOWCHARGE=1 (6.4 mA trickle, 10 min tOUTTRICKLE)
+	  ONLY when VBUS is present, pack voltage was read (<2.10 V), NTC monitor
+	  is active, board temp is inside +11..+42 C, and zero charger errors are
+	  latched. Automatically clears BCHGVBATLOWCHARGE=0 once VBAT >= 2.20 V
+	  (while keeping trickle enabled through 2.20..2.79 V) or if any safety
+	  gate drops. Never writes TASKRELEASEERR or TASKCLEARSAFETYTIMER.
+
+config BAND_SELFTEST_REPEAT_S
+	int "Repeat the self-test every N seconds (0 = run once)"
+	default 0
+	help
+	  Useful during bench bring-up: fix a wire, watch the next pass. A bus
+	  or rail fault clears on the next pass; a sensor driver that failed to
+	  start stays failed until the board is reset.
+
+config BAND_FLASH_FITTED
+	bool "The flash chip U6 (W25N02JWZEIF 256 MB) is fitted on this board"
+	default y if BOARD_HEALTHKIT_BAND_D
+	help
+	  On for the Band Rev D pod, which fits a Winbond W25N02JWZEIF (256 MB
+	  1.8 V SLC NAND) on the power-gated +VSTORE rail: any chip that does not
+	  answer with EF BF 22 (including half-capacity W25N01JW EF BC 21) is a failure.
+	  Off on the DK + kits target.
+
+config BAND_TARGET_KITS
+	bool "Hardware is the evaluation kits on the nRF54L15 DK, not a Rev D pod"
+	help
+	  Set by boards/nrf54l15dk_nrf54l15_cpuapp.conf. The kits differ from
+	  the Rev D pod in ways the self-test must know:
+	  - the ordered bench PMIC is an nPM1304-EK (nordic,npm1304-charger), NOT
+	    an nPM1300, so VTERM/VTERMR/ISET encodings and fixed 125 mA discharge
+	    limit follow the nPM1304 register map;
+	  - the AS7058 Click (MIKROE-6851 v102) ties VCSELS to DVDD, leaves VCSELA
+	    open, and powers its 3.3 V LED LDO from mikroBUS +5V, so VLED_EN is not used;
+	  - TMP119 and DA7280 breakouts are optional on Bus A (absence is a note);
+	  - the nPM1304-EK's BUCK1/BUCK2 jumpers may be left on;
+	  - the DK's MX25R64 sits on SPIM00 (not power-gated by LDSW2).
+
+config BAND_KITS_CLICK_ONLY
+	bool "Kits Click-only optical bench mode (no nPM1304-EK, no charger, no cell)"
+	depends on BAND_TARGET_KITS
+	default n
+	help
+	  When enabled (typically with boards/nrf54l15dk_click_only.conf and
+	  boards/nrf54l15dk_click_only.overlay), the self-test runs ONLY the
+	  MIKROE-6851 Life Metrics Click (AS7058A + SFH 7074, I2C 0x55) optical
+	  verification and skips all PMIC, charger, Bus A sensor, and flash tests.
+	  Requires only the nRF54L15-DK (VDD set to 3.0 V or 3.3 V in Board
+	  Configurator) and Click wired with +5V; no nPM1304-EK or battery cell.
+
+config BAND_KITS_BUS_A_ONLY
+	bool "Kits Stage 1 Bus-A-only mode (DK + nPM1304-EK + ADXL367 @ 1.8 V; Click disconnected)"
+	depends on BAND_TARGET_KITS && !BAND_KITS_CLICK_ONLY
+	default n
+	help
+	  Used for KIT_WIRING.md Stage 1 at 1.8 V where the 3.3 V Life Metrics
+	  Click is intentionally disconnected. Verifies nPM1304-EK (PMIC,
+	  charger registers, NTC window), Bus A scan (0x1D, 0x6B), ADXL367,
+	  and DK flash while skipping TWIM22 Click probing so a healthy Stage 1
+	  hookup reports an unambiguous PASS. Keep Click required for Stage 0
+	  (Click-only) and Stage 2 (full kits).
+
+config BAND_CLICK_PPG_CYCLES
+	int "Consecutive LED-OFF/LED-ON optical cycles per kits Click run"
+	depends on BAND_TARGET_KITS && !BAND_KITS_BUS_A_ONLY
+	range 1 10
+	default 3
+	help
+	  Number of back-to-back LED-OFF (32 samples) then LED-ON (32 samples)
+	  captures executed against the same fixed target during afe.ppg on the
+	  MIKROE-6851 Click. Every cycle logs all 32 samples per phase and must
+	  independently pass status, non-flatline, and optical-delta checks so
+	  repeatability is demonstrated in a single run.
+
+config BAND_CLICK_MULTI_LED
+	bool "Verify Click second Green PD (PD3), Red LED2->PD5, and IR LED3->PD5"
+	depends on BAND_TARGET_KITS && !BAND_KITS_BUS_A_ONLY
+	default y
+	help
+	  After the primary 3-cycle Green LED1->PD2 (SFH 7074 PD1) optical check
+	  on MIKROE-6851 Life Metrics Click, runs 1 LED-OFF/LED-ON cycle each for:
+	    - Green LED1 (0x46, SUB1=1) -> AS7058 PD3 (0x5A=0x04, SFH 7074 PD2 green)
+	    - Red   LED2 (0x47, SUB1=2) -> AS7058 PD5 (0x5A=0x10, SFH 7074 PD3 broadband)
+	    - IR    LED3 (0x48, SUB1=3) -> AS7058 PD5 (0x5A=0x10, SFH 7074 PD3 broadband)
+	  Validates all 3 SFH 7074 emitters and all 3 photodiodes (including the
+	  SpO2 Red/IR broadband path) in a single Stage 0 or Stage 2 run.
+
+config BAND_GATE6_VBUS_HOLD_MS
+	int "EVT0 Gate 6 hold window with +VLED active to test live charger insertion (ms)"
+	default 0
+	help
+	  When non-zero on the pod build (battery only), test_afe() holds AVDD_EN
+	  and VLED_EN active for up to this many milliseconds while polling
+	  band_afe_vbus_guard() every 1 ms. Attaching the 5 V charger clip during
+	  this window triggers immediate DS001077 Table 4 emergency shutdown
+	  (AVDD_EN=0 -> 5 ms active discharge -> VLED_EN=0) so the handoff can be
+	  scoped cleanly on EVT0.
+
+config BAND_POD_PPG_CYCLES
+	int "Consecutive LED-OFF/LED-ON optical cycles per pod SPI self-test run"
+	depends on !BAND_TARGET_KITS
+	range 1 10
+	default 1
+	help
+	  Number of back-to-back LED-OFF (32 samples) then LED-ON (32 samples)
+	  captures executed over SPIM22 (DS001077 Figs. 59-60) on the Rev D pod
+	  using +VLED (4.5 V), Green LED1, and summed IR-cut photodiodes PD1+PD2
+	  (PPG1_PDSEL1 = 0x03). Polls band_afe_vbus_guard() throughout the burst.
+
+config BAND_POD_PPG_REQUIRE_DELTA
+	bool "Require positive LED-ON vs LED-OFF optical delta (>=100 counts) on pod SPI PPG burst"
+	depends on !BAND_TARGET_KITS
+	default y
+	help
+	  On by default: place a matte white card or finger over D301 (SFH 7074)
+	  during pod self-test so dead LED/PD solder joints cannot false-pass.
+	  Set to n only for open-air bare-board debugging without a target.
+
+config BAND_GATE5_ENTER_SHIP_MODE
+	bool "EVT0 Gate 5.4: enter nPM1300 Ship Mode after self-test (battery only, VBUS absent)"
+	depends on !BAND_TARGET_KITS && !BAND_KITS_CLICK_ONLY
+	default n
+	help
+	  Off by default. When enabled on the Rev D pod, after self-test finishes
+	  with VBUS confirmed absent and all gated rails off, writes nPM1300 SHIP
+	  TASKENTERSHIPMODE (0x0B:0x02 = 1) so +VSYS/+1V8 passive decay (~35 s to
+	  <50 mV) can be scoped at U5 ADXL367 VS (C401.1). Pulse J502.3 (SHPHLD)
+	  low or attach VBUS to exit Ship Mode.
+
+config BAND_GATE6_STRESS_TEST
+	bool "EVT0 Gate 6.2: coincident SFH 7074 LED1 + DA7280 LRA DRO stress pulse (battery only)"
+	depends on !BAND_TARGET_KITS && !BAND_KITS_CLICK_ONLY
+	default n
+	help
+	  Off by default (normal runtime enforces the LRA/VLED mutual
+	  exclusion interlock). When enabled on the Rev D pod (battery only, VBUS
+	  absent), drives a conservative short DA7280 DRO LRA pulse concurrently
+	  with SFH 7074 Green LED1 on +VLED while polling band_afe_vbus_guard()
+	  to characterize peak IBAT vs nPM1300 200 mA IBATLIMLOW and Renata 2C
+	  pulse limits. Unconditionally restores DA7280 to 0.36 uA IDLE
+	  (TOP_CTL1=0x00, STANDBY_EN=0) afterward.
+
+if BAND_GATE6_STRESS_TEST
+
+config BAND_LRA_FREQ_HZ
+	int "Gate 6.2 M201 LRA resonant frequency (Hz; 250 VLV041035L, 235 VG0832022D)"
+	range 100 350
+	default 250
+	help
+	  Programs DA7280 FRQ_LRA_PER_H/L (0x0A/0x0B) instead of the 174 Hz reset
+	  default. Verify against the actual soldered M201 LRA datasheet.
+
+config BAND_LRA_NOMMAX_MV
+	int "Gate 6.2 DA7280 ACTUATOR_NOMMAX cap (mV, step 23.4 mV)"
+	range 500 2500
+	default 1500
+
+config BAND_LRA_ABSMAX_MV
+	int "Gate 6.2 DA7280 ACTUATOR_ABSMAX cap (mV, step 23.4 mV)"
+	range 500 3000
+	default 1800
+
+config BAND_LRA_IMAX_MA
+	int "Gate 6.2 DA7280 ACTUATOR3 IMAX cap (mA, 28.6 + 7.2*code)"
+	range 36 200
+	default 100
+
+config BAND_LRA_PULSE_MS
+	int "Gate 6.2 coincident DRO LRA pulse duration (ms)"
+	range 10 200
+	default 50
+
+endif # BAND_GATE6_STRESS_TEST
+
+source "Kconfig.zephyr"

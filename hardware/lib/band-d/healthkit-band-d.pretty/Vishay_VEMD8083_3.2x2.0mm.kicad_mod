@@ -1,0 +1,161 @@
+(footprint "Vishay_VEMD8083_3.2x2.0mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Vishay VEMD8083 PIN photodiode, 3.2 x 2.0 x 0.6 mm; pad 1 = cathode, pad 2 = anode; maker's recommended pads")
+	(tags "vemd8083 photodiode")
+	(property "Reference" "REF**"
+		(at 0 -1.8 0)
+		(layer "F.SilkS")
+		(uuid "a1abf76a-29f0-5848-8363-9b20f98246d6")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "Vishay_VEMD8083_3.2x2.0mm"
+		(at 0 1.8 0)
+		(layer "F.Fab")
+		(uuid "09cc04e8-d0a9-5f06-a589-95dae787c370")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.vishay.com/docs/80492/vemd8083.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "efe18ca8-ed1c-5199-b555-a8a5bd9416db")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Description" "Vishay VEMD8083 PIN photodiode, 3.2 x 2.0 x 0.6 mm; pad 1 = cathode, pad 2 = anode; maker's recommended pads"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eeb069d1-2889-58d1-9efb-50e9429b7d1d")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.6 -1)
+		(end 1.6 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1661077c-6b62-57ec-b99c-5feb57f4433c")
+	)
+	(fp_line
+		(start 1.6 -1)
+		(end 1.6 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "80999e6d-3c61-5289-9a1e-4ced6038cc3b")
+	)
+	(fp_line
+		(start 1.6 1)
+		(end -1.6 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9a462233-521c-5728-8b65-cdc96f5c4594")
+	)
+	(fp_line
+		(start -1.6 1)
+		(end -1.6 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f763cc87-6eed-54c8-9932-0dbdc7e92358")
+	)
+	(fp_line
+		(start -1.75 -1.2)
+		(end 1.75 -1.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8e13e9fe-bea8-5301-8cdd-aa471acb1a76")
+	)
+	(fp_line
+		(start 1.75 -1.2)
+		(end 1.75 1.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "87775e6c-ffb4-5c10-9ae2-85b57299922b")
+	)
+	(fp_line
+		(start 1.75 1.2)
+		(end -1.75 1.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3461f3a7-64b3-580f-97bd-2013b9265025")
+	)
+	(fp_line
+		(start -1.75 1.2)
+		(end -1.75 -1.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "38255f01-1f1d-5d9c-94db-3298c5eb510e")
+	)
+	(fp_circle
+		(center 1.8 -1.1)
+		(end 1.88 -1.1)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "32de97e5-73f4-5226-935a-12e1e3c7abda")
+	)
+	(pad "2" smd roundrect
+		(at -1.25 0)
+		(size 0.5 1.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "55ccb6a9-8854-5789-9a24-a5da61e936be")
+	)
+	(pad "1" smd roundrect
+		(at 1.25 0)
+		(size 0.5 1.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "f644b561-bdf2-5c9e-83bf-56c4c3049dac")
+	)
+	(embedded_fonts no)
+)

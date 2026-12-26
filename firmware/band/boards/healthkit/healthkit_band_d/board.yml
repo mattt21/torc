@@ -1,0 +1,6 @@
+board:
+  name: healthkit_band_d
+  full_name: HealthKit band pod (band-d)
+  vendor: healthkit
+  socs:
+    - name: nrf54l15

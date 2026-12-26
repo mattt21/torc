@@ -1,0 +1,9 @@
+# Local binding: Renesas DA7280 LRA/ERM haptic driver (I2C 0x4A).
+# Used by src/selftest.c for presence, CHIP_REV (0xBA), and 0.36 uA IDLE verification.
+# SPDX-License-Identifier: Apache-2.0
+
+description: Renesas DA7280 low-power LRA/ERM haptic driver
+
+compatible: "renesas,da7280"
+
+include: i2c-device.yaml

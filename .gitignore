@@ -1,0 +1,15 @@
+# KiCad
+*.kicad_prl
+*-backups/
+fp-info-cache
+*.lck
+_autosave-*
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+
+# Builds and systems
+build/
+.DS_Store

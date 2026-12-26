@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 690" width="1160" height="690" role="img" aria-label="Stage 0 Wiring: Click-Only Optical Capture (3.0 V + 5 V)">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1158" height="688" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="2" y="2" width="1156" height="68" rx="13" fill="#0F172A"/>
+  <rect x="2" y="50" width="1156" height="20" fill="#0F172A"/>
+  <text x="26" y="34" class="sans" font-size="20" font-weight="700" fill="#FFFFFF">Stage 0 Wiring: Click-Only Multi-Wavelength Optical Capture (3.0 V + 5 V)</text>
+  <text x="26" y="56" class="sans" font-size="12.5" fill="#CBD5E1">6 Jumpers ONLY · Exact PCA10156 Silkscreen · No nPM1304-EK · No ADXL367 · No Battery · NO R21/R22 Rework</text>
+
+  <!-- DK Board Card -->
+  <rect x="26" y="96" width="326" height="456" rx="12" fill="#0F4C5C" stroke="#083344" stroke-width="2.2"/>
+  <rect x="139" y="84" width="100" height="24" rx="5" fill="#94A3B8" stroke="#334155" stroke-width="1.5"/>
+  <text x="189" y="100" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#0F172A">USB-C J3</text>
+  <text x="44" y="131" class="sans" font-size="16" font-weight="700" fill="#FFFFFF">Nordic nRF54L15-DK</text>
+  <text x="44" y="148" class="mono" font-size="10.5" fill="#BAE6FD">PCA10156 Rev 1.0.0 · SW4 POWER: ON</text>
+  <rect x="44" y="159" width="144" height="23" rx="11.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="116" y="174" text-anchor="middle" class="sans" font-size="9.6" font-weight="700" fill="#065F46">P6 (JP1 2–3): FITTED</text>
+  <rect x="194" y="159" width="140" height="23" rx="11.5" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="264" y="174" text-anchor="middle" class="sans" font-size="9.6" font-weight="700" fill="#334155">R21/R22: UNTOUCHED</text>
+
+  <rect x="44" y="191" width="290" height="114" rx="8" fill="#082F49" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="54" y="209" class="sans" font-size="11" font-weight="700" fill="#7DD3FC">Board Configurator (Set BEFORE Wiring):</text>
+  <text x="54" y="228" class="sans" font-size="10.2" fill="#E0F2FE">VDD (nPM VOUT1): <tspan class="mono" font-weight="700" fill="#FDBA74">3.0 V</tspan></text>
+  <text x="54" y="243.5" class="sans" font-size="10.2" fill="#E0F2FE">VCOM0 (P0.00/01): <tspan class="mono" font-weight="700" fill="#86EFAC">ON, HWFC autodetect OFF</tspan></text>
+  <text x="54" y="259" class="sans" font-size="10.2" fill="#E0F2FE">VCOM1: <tspan class="mono" font-weight="700" fill="#FCA5A5">OFF (mandatory: isolates P1.04–07)</tspan></text>
+  <text x="54" y="274.5" class="sans" font-size="10.2" fill="#E0F2FE">Power to LEDs: <tspan class="mono" font-weight="700" fill="#FCA5A5">OFF (LED1 shares P1.10)</tspan></text>
+  <text x="54" y="290" class="sans" font-size="10.2" fill="#E0F2FE">Button 2 (SW5, P1.08): <tspan class="mono" font-weight="700" fill="#CBD5E1">Do NOT press</tspan></text>
+
+  <rect x="164" y="316" width="180" height="224" rx="8" fill="#082F49" stroke="#0EA5E9" stroke-width="1.2"/>
+  <text x="174" y="333" class="sans" font-size="9.4" font-weight="700" fill="#7DD3FC">ACTUAL DK SILKSCREEN</text>
+  <text x="330" y="358" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#FFFFFF">VDD:IO (3.0 V)</text>
+  <text x="330" y="392" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#FFFFFF">GND</text>
+  <text x="330" y="426" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#FFFFFF">P5V0 (P30–32)</text>
+  <text x="330" y="460" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#FFFFFF">P1.11 (11·SCL)</text>
+  <text x="330" y="494" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#FFFFFF">P1.10 (10·SDA)</text>
+  <text x="330" y="528" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#FFFFFF">P1.06 (06·INT)</text>
+
+  <!-- Click Card -->
+  <rect x="594" y="96" width="456" height="456" rx="12" fill="#1E293B" stroke="#0F172A" stroke-width="2.2"/>
+  <rect x="596" y="98" width="452" height="8" rx="4" fill="#DC2626"/>
+  <text x="822" y="129" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#FFFFFF">MIKROE-6851 Life Metrics Click (v102)</text>
+  <text x="822" y="146" text-anchor="middle" class="mono" font-size="10.8" fill="#94A3B8">AS7058A (I²C 0x55) + SFH 7074 Optical Sensor</text>
+  <rect x="606" y="202" width="82" height="284" rx="6" fill="#0F172A" stroke="#475569" stroke-width="1.3"/>
+  <rect x="956" y="202" width="82" height="284" rx="6" fill="#0F172A" stroke="#475569" stroke-width="1.3"/>
+  <text x="647" y="197" text-anchor="middle" class="sans" font-size="9" font-weight="700" fill="#94A3B8">LEFT mikroBUS</text>
+  <text x="997" y="197" text-anchor="middle" class="sans" font-size="9" font-weight="700" fill="#94A3B8">RIGHT mikroBUS</text>
+  <text x="628" y="224" class="mono" font-size="11.2" fill="#64748B">IT2</text>
+  <text x="628" y="259" class="mono" font-size="11.2" fill="#64748B">RST</text>
+  <text x="628" y="294" class="mono" font-size="11.2" fill="#64748B">CS</text>
+  <text x="628" y="329" class="mono" font-size="11.2" fill="#64748B">SCK</text>
+  <text x="628" y="364" class="mono" font-size="11.2" fill="#64748B">CIPO</text>
+  <text x="628" y="399" class="mono" font-size="11.2" fill="#64748B">COPI</text>
+  <text x="628" y="434" class="mono" font-size="11.2" font-weight="700" fill="#FFFFFF">+3.3V</text>
+  <text x="628" y="469" class="mono" font-size="11.2" font-weight="700" fill="#FFFFFF">GND</text>
+
+  <text x="1016" y="224" text-anchor="end" class="mono" font-size="11.2" fill="#64748B">PWM</text>
+  <text x="1016" y="259" text-anchor="end" class="mono" font-size="11.2" font-weight="700" fill="#FFFFFF">IT1</text>
+  <text x="1016" y="294" text-anchor="end" class="mono" font-size="11.2" fill="#64748B">TX</text>
+  <text x="1016" y="329" text-anchor="end" class="mono" font-size="11.2" fill="#64748B">RX</text>
+  <text x="1016" y="364" text-anchor="end" class="mono" font-size="11.2" font-weight="700" fill="#FFFFFF">SCL</text>
+  <text x="1016" y="399" text-anchor="end" class="mono" font-size="11.2" font-weight="700" fill="#FFFFFF">SDA</text>
+  <text x="1016" y="434" text-anchor="end" class="mono" font-size="11.2" font-weight="700" fill="#FFFFFF">+5V</text>
+  <text x="1016" y="469" text-anchor="end" class="mono" font-size="11.2" fill="#64748B">GND</text>
+
+  <!-- SMD Jumper & LD1 Badges -->
+  <rect x="702" y="162" width="122" height="23" rx="11.5" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="763" y="177" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#065F46">JP1=3V3 (0Ω SMD)</text>
+  <rect x="830" y="162" width="114" height="23" rx="11.5" fill="#064E3B" stroke="#10B981" stroke-width="1.3"/>
+  <circle cx="842" cy="173.5" r="4.5" fill="#4ADE80"/>
+  <text x="852" y="177" class="sans" font-size="9.2" font-weight="700" fill="#A7F3D0">LD1 (3.3V only)</text>
+
+  <!-- SFH 7074 Optical Module Box -->
+  <rect x="704" y="206" width="236" height="138" rx="10" fill="#0F172A" stroke="#22C55E" stroke-width="2"/>
+  <text x="822" y="226" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#86EFAC">SFH 7074 (All 3 LEDs + 3 PDs)</text>
+  <rect x="716" y="236" width="96" height="44" rx="5" fill="#14532D" stroke="#4ADE80" stroke-width="1.4"/>
+  <text x="764" y="253" text-anchor="middle" class="mono" font-size="9.6" font-weight="700" fill="#4ADE80">LED1 Green</text>
+  <text x="764" y="269" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#FCA5A5">LED2 R · LED3 IR</text>
+  <rect x="818" y="236" width="8" height="44" fill="#334155"/>
+  <rect x="832" y="236" width="96" height="44" rx="5" fill="#1E3A8A" stroke="#60A5FA" stroke-width="1.4"/>
+  <text x="880" y="253" text-anchor="middle" class="mono" font-size="9.4" font-weight="700" fill="#93C5FD">PD2/PD3 (G)</text>
+  <text x="880" y="269" text-anchor="middle" class="mono" font-size="9.2" font-weight="700" fill="#E0F2FE">PD5 (Broadband)</text>
+
+  <rect x="716" y="292" width="212" height="42" rx="6" fill="#FEFCE8" stroke="#EAB308" stroke-width="1.5"/>
+  <text x="822" y="309" text-anchor="middle" class="sans" font-size="10.2" font-weight="700" fill="#854D0E">Hold Fixed Matte Target 1–3 mm</text>
+  <text x="822" y="324" text-anchor="middle" class="sans" font-size="9.5" fill="#A16207">Keep it still between runs (~6 s each)</text>
+
+  <!-- +5V Warning Box -->
+  <rect x="704" y="362" width="236" height="82" rx="8" fill="#450A0A" stroke="#EF4444" stroke-width="1.8"/>
+  <text x="822" y="382" text-anchor="middle" class="sans" font-size="11.2" font-weight="700" fill="#FCA5A5">WIRE 2 (+5V) IS MANDATORY</text>
+  <text x="822" y="399" text-anchor="middle" class="sans" font-size="9.8" fill="#FECACA">Feeds U9 (3.3V LED LDO) for SFH 7074.</text>
+  <text x="822" y="415" text-anchor="middle" class="sans" font-size="9.8" fill="#FECACA">LD1 PWR stays lit without +5V — ALWAYS</text>
+  <text x="822" y="431" text-anchor="middle" class="sans" font-size="9.8" font-weight="700" fill="#FDE68A">DMM-verify +5.0 V on Click +5V pin</text>
+
+  <text x="822" y="532" text-anchor="middle" class="sans" font-size="10" fill="#94A3B8">Leave IT2 (AN), RST, CS, SCK, CIPO, COPI, PWM, TX, RX open</text>
+
+  <!-- Wires (White halo + color) -->
+  <!-- Wire 6: INT (purple dashed) -->
+  <path d="M 346 524 L 378 524 L 378 608 L 1134 608 L 1134 255 L 1028 255" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 346 524 L 378 524 L 378 608 L 1134 608 L 1134 255 L 1028 255" fill="none" stroke="#7C3AED" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+  <!-- Wire 5: SDA (green) -->
+  <path d="M 346 490 L 400 490 L 400 594 L 1116 594 L 1116 395 L 1028 395" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 346 490 L 400 490 L 400 594 L 1116 594 L 1116 395 L 1028 395" fill="none" stroke="#059669" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Wire 4: SCL (blue) -->
+  <path d="M 346 456 L 422 456 L 422 580 L 1098 580 L 1098 360 L 1028 360" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 346 456 L 422 456 L 422 580 L 1098 580 L 1098 360 L 1028 360" fill="none" stroke="#2563EB" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Wire 2: +5V (red) -->
+  <path d="M 346 422 L 444 422 L 444 566 L 1080 566 L 1080 430 L 1028 430" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 346 422 L 444 422 L 444 566 L 1080 566 L 1080 430 L 1028 430" fill="none" stroke="#DC2626" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Wire 3: GND (black) -->
+  <path d="M 346 388 L 478 388 L 478 465 L 616 465" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 346 388 L 478 388 L 478 465 L 616 465" fill="none" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Wire 1: 3.0V (orange) -->
+  <path d="M 346 354 L 516 354 L 516 430 L 616 430" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 346 354 L 516 354 L 516 430 L 616 430" fill="none" stroke="#EA580C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Wire Badges (Clean — Zero Collisions!) -->
+  <circle cx="516" cy="354" r="10.5" fill="#EA580C" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="516" y="357.8" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="532" y="358" class="sans" font-size="11" font-weight="700" fill="#EA580C">3.0 V</text>
+
+  <circle cx="478" cy="388" r="10.5" fill="#1E293B" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="478" y="391.8" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="546" y="458" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#1E293B">GND</text>
+
+  <circle cx="444" cy="422" r="10.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="444" y="425.8" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">2</text>
+  <circle cx="422" cy="456" r="10.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="422" y="459.8" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">4</text>
+  <circle cx="400" cy="490" r="10.5" fill="#059669" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="400" y="493.8" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">5</text>
+  <circle cx="378" cy="524" r="10.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="378" y="527.8" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">6</text>
+
+  <!-- 6-Wire Legend Box -->
+  <rect x="368" y="98" width="210" height="214" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="382" y="120" class="sans" font-size="12" font-weight="700" fill="#0F172A">6-Wire Legend</text>
+  <circle cx="388" cy="144" r="10.5" fill="#EA580C" stroke="#FFFFFF" stroke-width="2"/><text x="388" y="147.8" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="405" y="148" class="sans" font-size="10.6" font-weight="600" fill="#0F172A">VDD:IO → +3.3V (3.0 V)</text>
+  <circle cx="388" cy="171" r="10.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/><text x="388" y="174.8" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="405" y="175" class="sans" font-size="10.6" font-weight="700" fill="#991B1B">P5V0 → +5V (REQUIRED)</text>
+  <circle cx="388" cy="198" r="10.5" fill="#1E293B" stroke="#FFFFFF" stroke-width="2"/><text x="388" y="201.8" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="405" y="202" class="sans" font-size="10.6" font-weight="600" fill="#0F172A">GND → GND (0 V)</text>
+  <circle cx="388" cy="225" r="10.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/><text x="388" y="228.8" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="405" y="229" class="sans" font-size="10.6" font-weight="600" fill="#0F172A">P1.11 → SCL (I²C Clk)</text>
+  <circle cx="388" cy="252" r="10.5" fill="#059669" stroke="#FFFFFF" stroke-width="2"/><text x="388" y="255.8" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">5</text>
+  <text x="405" y="256" class="sans" font-size="10.6" font-weight="600" fill="#0F172A">P1.10 → SDA (I²C Data)</text>
+  <circle cx="388" cy="279" r="10.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="2"/><text x="388" y="282.8" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#FFFFFF">6</text>
+  <text x="405" y="283" class="sans" font-size="10.6" font-weight="600" fill="#0F172A">P1.06 → IT1 (INT slot)</text>
+
+  <!-- Pin Dots -->
+  <circle cx="346" cy="354" r="5.2" fill="#EA580C" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="346" cy="388" r="5.2" fill="#1E293B" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="346" cy="422" r="5.2" fill="#DC2626" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="346" cy="456" r="5.2" fill="#2563EB" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="346" cy="490" r="5.2" fill="#059669" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="346" cy="524" r="5.2" fill="#7C3AED" stroke="#0F172A" stroke-width="1.5"/>
+
+  <circle cx="616" cy="220" r="5.2" fill="#475569" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="616" cy="255" r="5.2" fill="#475569" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="616" cy="290" r="5.2" fill="#475569" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="616" cy="325" r="5.2" fill="#475569" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="616" cy="360" r="5.2" fill="#475569" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="616" cy="395" r="5.2" fill="#475569" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="616" cy="430" r="5.2" fill="#EA580C" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="616" cy="465" r="5.2" fill="#1E293B" stroke="#0F172A" stroke-width="1.5"/>
+
+  <circle cx="1028" cy="220" r="5.2" fill="#475569" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="1028" cy="255" r="5.2" fill="#7C3AED" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="1028" cy="290" r="5.2" fill="#475569" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="1028" cy="325" r="5.2" fill="#475569" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="1028" cy="360" r="5.2" fill="#2563EB" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="1028" cy="395" r="5.2" fill="#059669" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="1028" cy="430" r="5.2" fill="#DC2626" stroke="#0F172A" stroke-width="1.5"/>
+  <circle cx="1028" cy="465" r="5.2" fill="#475569" stroke="#0F172A" stroke-width="1.5"/>
+
+  <!-- Bottom Pass Gate Bar -->
+  <rect x="26" y="626" width="1108" height="48" rx="9" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6"/>
+  <text x="42" y="645" class="mono" font-size="11.2" font-weight="700" fill="#065F46">FLASH: $NCS/.venv/bin/west flash -d /tmp/band-build-dk-click</text>
+  <text x="42" y="664" class="sans" font-size="10.8" fill="#065F46"><tspan font-weight="700">PASS GATE:</tspan> afe.id 0x92 · afe.ppg (3× G→PD2) + ppg_g2 (PD3) + ppg_red/ir (PD5) + afe.int 0→1→0 · Save 2× Reset logs</text>
+</svg>

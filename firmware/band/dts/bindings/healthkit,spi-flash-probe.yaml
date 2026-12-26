@@ -1,0 +1,11 @@
+# Local binding: a bare SPI device used to read a flash chip's JEDEC ID.
+# Band Rev D fits a 1.8 V Winbond W25N02JWZEIF (2 Gbit / 256 MB SLC NAND) on
+# the power-gated +VSTORE rail (nPM1300 LDSW2). Replace with "jedec,spi-nand"
+# when the storage layer is brought up.
+# SPDX-License-Identifier: Apache-2.0
+
+description: Power-gated SPI flash footprint; probed by JEDEC ID only
+
+compatible: "healthkit,spi-flash-probe"
+
+include: spi-device.yaml
