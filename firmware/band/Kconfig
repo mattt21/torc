@@ -1,7 +1,7 @@
-# Health Band (Rev D) firmware: application options.
+# Torc (Rev D) firmware: application options.
 # SPDX-License-Identifier: Apache-2.0
 
-mainmenu "Health Band firmware"
+mainmenu "Torc firmware"
 
 config BAND_SELFTEST_ENABLE_CHARGING
 	bool "Enable the charger after the self-test has verified its settings"
@@ -41,7 +41,7 @@ config BAND_SELFTEST_REPEAT_S
 
 config BAND_FLASH_FITTED
 	bool "The flash chip U6 (W25N02JWZEIF 256 MB) is fitted on this board"
-	default y if BOARD_HEALTHKIT_BAND_D
+	default y if BOARD_TORC_BAND_D
 	help
 	  On for the Band Rev D pod, which fits a Winbond W25N02JWZEIF (256 MB
 	  1.8 V SLC NAND) on the power-gated +VSTORE rail: any chip that does not

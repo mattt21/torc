@@ -1,7 +1,7 @@
 (kicad_sch (version 20231120) (generator "eeschema") (generator_version "8.0")
   (uuid "3b1ef4de-98e8-5150-ace8-90d26428421c")
   (paper "A3")
-  (title_block (title "Open Health Band · Rev D (EVT0 Unified Platform)") (date "2026-12-01") (rev "D") (company "")
+  (title_block (title "Torc · Rev D (EVT0 Unified Platform)") (date "2026-12-01") (rev "D") (company "")
     (comment 1 "10x Unified Architecture: nPM1300 + TPS61299 4.5 V + SFH 7074 + DA7280 + W25N02JW + AS7058 SPI") (comment 2 "Plan: hardware/band/band-d/ARCHITECTURE.md"))
   (lib_symbols)
   (sheet (at 25.40 30.48) (size 50.80 17.78) (fields_autoplaced yes)

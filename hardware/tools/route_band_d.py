@@ -1735,7 +1735,7 @@ def main():
             "    )\n"
         )
         s = s.replace("    (padstack Round[T]Pad_200.000000_um\n", pofv_pstk + "    (padstack Round[T]Pad_200.000000_um\n", 1)
-        u3_img_hdr = '(image "healthkit:ams_WLCSP-42_2.77x2.50mm_P0.4mm"'
+        u3_img_hdr = '(image "torc:ams_WLCSP-42_2.77x2.50mm_P0.4mm"'
         idx0 = s.find(u3_img_hdr)
         assert idx0 >= 0, "U3 image not found in DSN"
         idx1 = s.find("\n    (image ", idx0 + 10)

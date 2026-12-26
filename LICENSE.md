@@ -20,12 +20,12 @@ You may redistribute and modify this source and make products using it under the
 
 This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE. Please see the CERN-OHL-S v2 for applicable conditions.
 
-Source location: https://github.com/mattt21/health-kit
+Source location: https://github.com/mattt21/torc
 
 As per CERN-OHL-S v2 section 4, should you produce hardware based on this source, you must where practicable maintain the Source Location visible on the external case of the product or in its documentation.
 
 ## Parts from elsewhere
 
-- The power symbols in `hardware/lib/band-d/healthkit-band-d.kicad_sym` are adapted from the [KiCad libraries](https://www.kicad.org/libraries/license/), as are the standard symbols and footprints embedded in the design files. They stay under CC-BY-SA 4.0 with the KiCad library exception.
+- The power symbols in `hardware/lib/band-d/torc-band-d.kicad_sym` are adapted from the [KiCad libraries](https://www.kicad.org/libraries/license/), as are the standard symbols and footprints embedded in the design files. They stay under CC-BY-SA 4.0 with the KiCad library exception.
 - The firmware builds against Nordic's nRF Connect SDK and Zephyr, which are not included here and have their own licenses.
 - Product names and logos are not licensed. Chip and company names belong to their owners.

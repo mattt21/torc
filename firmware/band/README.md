@@ -30,7 +30,7 @@ cd $NCS/ws
 **Rev D board**
 
 ```sh
-$NCS/.venv/bin/west build -p always -b healthkit_band_d/nrf54l15/cpuapp $APP \
+$NCS/.venv/bin/west build -p always -b torc_band_d/nrf54l15/cpuapp $APP \
   -d /tmp/band-build-pod -- -DBOARD_ROOT=$APP
 ```
 

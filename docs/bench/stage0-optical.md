@@ -51,6 +51,8 @@
 
 ## 4. Raw Capture Logs
 
+*Captured before the project was named Torc, so the banner shows the earlier working name.*
+
 ### Run 1 — Fixed Matte Target (Reset #1)
 
 ```text

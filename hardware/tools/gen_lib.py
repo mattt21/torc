@@ -1,14 +1,14 @@
 """Build the band's KiCad symbol and footprint library.
 
-Usage: python3 hardware/tools/gen_lib.py   -> hardware/lib/band-d/healthkit-band-d.kicad_sym + .pretty/
+Usage: python3 hardware/tools/gen_lib.py   -> hardware/lib/band-d/torc-band-d.kicad_sym + .pretty/
 """
 import pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import kicadgen as kg
 
 LIBROOT = pathlib.Path(__file__).resolve().parents[1] / "lib"
-BAND_D_SYM = LIBROOT / "band-d" / "healthkit-band-d.kicad_sym"
-BAND_D_FP = LIBROOT / "band-d" / "healthkit-band-d.pretty"
+BAND_D_SYM = LIBROOT / "band-d" / "torc-band-d.kicad_sym"
+BAND_D_FP = LIBROOT / "band-d" / "torc-band-d.pretty"
 
 BAND_D_RAILS = {
     "+VSYS": "System rail from nPM1300 VSYS (3.0-4.2 V on battery, 200 mA discharge cap; up to 5.5 V on USB)",

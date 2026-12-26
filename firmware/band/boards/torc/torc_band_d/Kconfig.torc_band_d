@@ -1,0 +1,5 @@
+# Torc (hardware/band/band-d): nRF54L15-QFAA, application core only.
+# SPDX-License-Identifier: Apache-2.0
+
+config BOARD_TORC_BAND_D
+	select SOC_NRF54L15_CPUAPP if BOARD_TORC_BAND_D_NRF54L15_CPUAPP

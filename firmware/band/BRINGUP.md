@@ -89,7 +89,7 @@ Black lead on `TP520` (`GND`). Wait for capacitive rails to settle.
 3. From the repo root, inside your nRF Connect SDK environment, build and flash the default (non-charging) self-test firmware using the pinned **`nRF Connect SDK v3.4.2` (LTS)** / **Zephyr `4.4.2`** / **Zephyr SDK `1.0.1`** toolchain (verified to include `nrfx_spim` **nRF54L15 Erratum 8** and `nordic,npm13xx` `active-discharge` support; compile-time `BUILD_ASSERT` guards enforce `nordic,npm1300` on pod builds and `nordic,npm1304` on DK kit builds):
 
 ```bash
-west build -p always -b healthkit_band_d/nrf54l15/cpuapp firmware/band -d /tmp/band-build-pod -- -DBOARD_ROOT=$(pwd)/firmware/band
+west build -p always -b torc_band_d/nrf54l15/cpuapp firmware/band -d /tmp/band-build-pod -- -DBOARD_ROOT=$(pwd)/firmware/band
 west flash -d /tmp/band-build-pod --recover
 ```
 

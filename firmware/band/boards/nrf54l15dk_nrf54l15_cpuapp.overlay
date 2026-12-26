@@ -50,7 +50,7 @@
 /* DK's own MX25R64 NOR flash sits on the pod's flash SPI pins (P2.01/02/04/05). */
 /delete-node/ &mx25r64;
 
-#include <healthkit/band_d_common.dtsi>
+#include <torc/band_d_common.dtsi>
 
 /* The bench setup uses an nPM1304-EK, NOT an nPM1300!
  * Override the pod's nPM1300 nodes with nPM1304 bindings so Zephyr's npm13xx_charger

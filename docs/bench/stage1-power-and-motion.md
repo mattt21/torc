@@ -60,6 +60,8 @@
 
 ## 4. Raw Capture Logs
 
+*Captured before the project was named Torc, so the banner shows the earlier working name.*
+
 ### Final Verified Stage 1 Run (`14/14 PASS`, `P3 = 10 kΩ` Restored)
 
 ```text

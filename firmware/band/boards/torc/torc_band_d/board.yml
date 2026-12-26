@@ -1,0 +1,6 @@
+board:
+  name: torc_band_d
+  full_name: Torc (band-d)
+  vendor: torc
+  socs:
+    - name: nrf54l15

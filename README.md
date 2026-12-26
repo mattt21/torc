@@ -1,14 +1,14 @@
-![The health band you truly own. Open source, from the sensors up.](docs/images/band.jpg)
+![Torc, an open source health band](docs/images/band.jpg)
 
 *Concept render of the finished band.*
 
-# Open Health Band
+# Torc
 
-**A screenless health band you can just wear, or fully own: your raw data, your algorithms, your hardware.**
+**An open source health band.**
 
-It will ship ready to wear, with our algorithms built in. If you want to go deeper, every raw signal is yours to read, and the hardware and firmware are yours to change. When someone in the community improves an algorithm, everyone wearing a band can use it.
+It will come ready to wear, with our algorithms built in. If you want to go deeper, you can read every raw signal and change the hardware and firmware. When someone in the community improves an algorithm, everyone wearing a band can use it.
 
-![Heart rate, heart rate variability, blood oxygen, breathing rate, sleep, stress response, heart rhythm, pulse arrival time, blood pressure trends, recovery, skin temperature, cycle tracking, activity, fall detection, hydration, and your own algorithm](docs/images/signals.jpg)
+![Heart rate, heart rate variability, blood oxygen, breathing rate, sleep, stress response, heart rhythm, pulse arrival time, blood pressure trends, recovery, skin temperature, cycle tracking, activity, fall detection, hydration, and whatever you build](docs/images/signals.jpg)
 
 ## What it senses
 
@@ -34,6 +34,10 @@ Bluetooth Low Energy (nRF54L15), 256 MB of storage for recording without a phone
 ![The six copper layers of the Rev D board](docs/images/layers.jpg)
 
 *Rendered from the design files in this repo.*
+
+## Contribute
+
+There are far more algorithms to write than one team can manage. Sleep, stress, recovery, heart rhythm and blood pressure trends are good places to start, and so is anything else you can read from the raw signals. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Get started
 

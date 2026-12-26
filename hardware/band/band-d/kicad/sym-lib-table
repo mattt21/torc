@@ -1,4 +1,4 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "healthkit")(type "KiCad")(uri "${KIPRJMOD}/../../../lib/band-d/healthkit-band-d.kicad_sym")(options "")(descr "Health Band Rev D symbols"))
+	(lib (name "torc")(type "KiCad")(uri "${KIPRJMOD}/../../../lib/band-d/torc-band-d.kicad_sym")(options "")(descr "Torc Rev D symbols"))
 )

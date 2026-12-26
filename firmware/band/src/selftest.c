@@ -1,5 +1,5 @@
 /*
- * Health Band (Rev D): boot self-test.
+ * Torc (Rev D): boot self-test.
  *
  * One line per item on the debug UART (uart30, P0.00/P0.01) and on RTT:
  *   PASS | FAIL | NOTE | SKIP   <item>   <detail>
@@ -2709,7 +2709,7 @@ int band_selftest_run(void)
 	vstore_start_status = 0U;
 #endif
 
-	printk("\n==== Health Band %s self-test, board %s ====\n",
+	printk("\n==== Torc %s self-test, board %s ====\n",
 	       IS_ENABLED(CONFIG_BAND_KITS_CLICK_ONLY)
 		       ? "DK Click-only optical"
 		       : (IS_ENABLED(CONFIG_BAND_KITS_BUS_A_ONLY)

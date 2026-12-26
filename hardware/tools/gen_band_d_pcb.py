@@ -36,7 +36,7 @@ BOARD = KDIR / "band-d.kicad_pcb"
 PRO = KDIR / "band-d.kicad_pro"
 KICAD_CLI = "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli"
 STOCK = pathlib.Path("/Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints")
-HKD = HERE.parent / "lib" / "band-d" / "healthkit-band-d.pretty"
+HKD = HERE.parent / "lib" / "band-d" / "torc-band-d.pretty"
 
 MM = pcbnew.FromMM
 X0, Y0 = 100.0, 100.0
@@ -401,7 +401,7 @@ def write_netclasses():
 
 def load_fp(fpid):
     lib, name = fpid.split(":")
-    fp = pcbnew.FootprintLoad(str(HKD if lib == "healthkit" else STOCK / f"{lib}.pretty"), name)
+    fp = pcbnew.FootprintLoad(str(HKD if lib == "torc" else STOCK / f"{lib}.pretty"), name)
     assert fp is not None, f"Missing footprint: {fpid}"
     fp.SetFPIDAsString(fpid)
     return fp

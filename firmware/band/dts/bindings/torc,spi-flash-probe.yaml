@@ -6,6 +6,6 @@
 
 description: Power-gated SPI flash footprint; probed by JEDEC ID only
 
-compatible: "healthkit,spi-flash-probe"
+compatible: "torc,spi-flash-probe"
 
 include: spi-device.yaml

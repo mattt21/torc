@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: Apache-2.0
 
-identifier: healthkit_band_d/nrf54l15/cpuapp
-name: HealthKit band pod (band-d), nRF54L15 application core
+identifier: torc_band_d/nrf54l15/cpuapp
+name: Torc (band-d), nRF54L15 application core
 type: mcu
 arch: arm
 toolchain:

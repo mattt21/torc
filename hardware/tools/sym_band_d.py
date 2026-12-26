@@ -133,7 +133,7 @@ def tps62821_dlc():
     right = [("6", "SW", P), ("8", "PG", OD), ("5", "PGND", PI), ("3", "AGND", PI)]
     return ic("TPS62821_DLC", left, right, half_w=8.89,
               desc="TI TPS62821DLCR 1 A +/-1% PWM step-down buck (4 uA Iq, 1.830 V centered digital rail), VSON-HR-8 2.0x1.5 mm",
-              fp="healthkit:Texas_DLC0008B_VSON-HR-8_2.0x1.5mm_P0.5mm",
+              fp="torc:Texas_DLC0008B_VSON-HR-8_2.0x1.5mm_P0.5mm",
               ds="https://www.ti.com/lit/ds/symlink/tps62821.pdf",
               mpn="TPS62821DLCR", mfr="Texas Instruments", value="TPS62821")
 
@@ -144,7 +144,7 @@ def tps61299_ybh():
     right = [("B1", "SW", P), ("B2", "VOUT", PO), ("A2", "GND", PI)]
     return ic("TPS61299_YBH", left, right, half_w=8.89,
               desc="TI TPS612994YBHR 95 nA Iq boost converter, 100 mA avg input limit, true shutdown, VOUT=4.5 V fast (VSEL=14.7k 1%), DSBGA-6",
-              fp="healthkit:TI_DSBGA-6_YBH_1.29x0.90mm_P0.4mm",
+              fp="torc:TI_DSBGA-6_YBH_1.29x0.90mm_P0.4mm",
               ds="https://www.ti.com/lit/ds/symlink/tps61299.pdf",
               mpn="TPS612994YBHR", mfr="Texas Instruments", value="TPS612994")
 
@@ -161,7 +161,7 @@ def as7058():
               ("B5", "PGND1", PI, 5.08), ("B2", "PGND2", PI, 7.62)]
     return ic("AS7058", left, right, top=top, bottom=bottom, half_w=12.7,
               desc="ams OSRAM AS7058A PPG/ECG/BioZ/EDA AFE, 8 LED / 8 PD, SPI/I2C, WLCSP-42 2.77x2.50 mm",
-              fp="healthkit:ams_WLCSP-42_2.77x2.50mm_P0.4mm",
+              fp="torc:ams_WLCSP-42_2.77x2.50mm_P0.4mm",
               ds="https://look.ams-osram.com/m/6b2e246fe55145c1/original/AS7058-IC-for-PPG-ECG-and-body-impedance-measurement.pdf",
               mpn="AS7058A-BWLM", mfr="ams OSRAM", value="AS7058A")
 
@@ -181,7 +181,7 @@ def sfh7074():
              ("5", "PD3_K", P), ("6", "PD3_A", P)]
     return ic("SFH7074", left, right, half_w=10.16,
               desc="ams OSRAM SFH 7074 BIOFY optical module: G/R/IR + 2x IR-cut PD (PD1/PD2) + broadband PD3 + internal barrier, 12.0x4.1x0.8 mm",
-              fp="healthkit:ams_SFH7074_12.0x4.1mm",
+              fp="torc:ams_SFH7074_12.0x4.1mm",
               ds="https://look.ams-osram.com/m/19bbfcad1aed2045/original/SFH-7074.pdf",
               mpn="SFH 7074", mfr="ams OSRAM", value="SFH7074")
 
@@ -191,7 +191,7 @@ def tmp119():
     right = [("C2", "ALERT", OD), ("C1", "ADD0", I), ("B2", "GND", PI)]
     return ic("TMP119_YBG", left, right, half_w=7.62,
               desc="TI TMP119 +/-0.08 C digital temperature sensor, I2C 0x48, DSBGA-6 (YBG) 1.49x0.95 mm",
-              fp="healthkit:TI_DSBGA-6_YBG_1.49x0.95mm_P0.4mm",
+              fp="torc:TI_DSBGA-6_YBG_1.49x0.95mm_P0.4mm",
               ds="https://www.ti.com/lit/ds/symlink/tmp119.pdf",
               mpn="TMP119AIYBGR", mfr="Texas Instruments", value="TMP119")
 
@@ -202,7 +202,7 @@ def adxl367():
     bottom = [("7", "GND", PI, -2.54), ("11", "GND", PI, 2.54)]
     return ic("ADXL367", left, right, bottom=bottom, half_w=10.16,
               desc="ADI ADXL367 ultralow-power 3-axis accelerometer, 0.89 uA @ 100 Hz, I2C/SPI, LGA-12 2.2x2.3 mm",
-              fp="healthkit:ADI_LGA-12_2.2x2.3mm_CC-12-4",
+              fp="torc:ADI_LGA-12_2.2x2.3mm_CC-12-4",
               ds="https://www.analog.com/media/en/technical-documentation/data-sheets/adxl367.pdf",
               mpn="ADXL367BCCZ-RL7", mfr="Analog Devices")
 
@@ -214,7 +214,7 @@ def da7280_qfn12():
     bottom = [("6", "GND_1", PI, -2.54), ("7", "GND_2", PI, 2.54)]
     return ic("DA7280_QFN12", left, right, bottom=bottom, half_w=10.16,
               desc="Renesas DA7280-00FV2 LRA/ERM haptic driver, I2C 0x4A, 0.36 uA shutdown, 12-pin FCQFN 3x3 mm (no EP)",
-              fp="healthkit:Renesas_FCQFN-12_3x3mm_P0.65mm",
+              fp="torc:Renesas_FCQFN-12_3x3mm_P0.65mm",
               ds="https://www.renesas.com/en/document/dst/da7280-datasheet",
               mpn="DA7280-00FV2", mfr="Renesas", value="DA7280")
 
@@ -235,7 +235,7 @@ def ant_2450at18d():
     right = [("2", "GND", P), ("3", "GND", P), ("4", "GND", P)]
     return ic("2450AT18D0100", left, right, half_w=12.7,
               desc="Johanson 2450AT18D0100001E 2.4 GHz chip antenna, 72% eff, 3.2x1.6x1.2 mm, 4.0x6.0 mm all-layer keepout",
-              fp="healthkit:Johanson_2450AT18D0100_3.2x1.6mm",
+              fp="torc:Johanson_2450AT18D0100_3.2x1.6mm",
               ds="https://www.johansontechnology.com/datasheets/2450AT18D0100/2450AT18D0100.pdf",
               mpn="2450AT18D0100001E", mfr="Johanson Technology", value="2450AT18D0100")
 
@@ -264,7 +264,7 @@ def ltc4368_dd10():
     bottom = [("5", "GND", PI, -2.54), ("11", "EP", PI, 2.54)]
     return ic("LTC4368_DD10", left, right, bottom=bottom, half_w=10.16,
               desc="ADI LTC4368-2 -40 V..+100 V UV/OV/reverse controller + 50 mV/-3 mV circuit breaker, 32 ms debounce, 10-DFN 3x3 mm",
-              fp="healthkit:ADI_DFN-10-1EP_3x3mm_P0.5mm_DD10",
+              fp="torc:ADI_DFN-10-1EP_3x3mm_P0.5mm_DD10",
               ds="https://www.analog.com/media/en/technical-documentation/data-sheets/ltc4368.pdf",
               mpn="LTC4368IDD-2#PBF", mfr="Analog Devices", value="LTC4368-2")
 
@@ -275,7 +275,7 @@ def sqs966enw_dual():
     right = [("5", "D2_A", P), ("6", "D2_B", P), ("4", "G2", I), ("3", "S2", P)]
     return ic("SQS966ENW_Dual", left, right, half_w=10.16,
               desc="Vishay SQS966ENW-T1_GE3 Dual 60 V N-MOSFET, VGS +/-20 V, RDS(on) <=48 mOhm @ 4.5 V, AEC-Q101, PowerPAK 1212-8W Dual 3.3x3.3 mm",
-              fp="healthkit:Vishay_PowerPAK_1212-8W_Dual",
+              fp="torc:Vishay_PowerPAK_1212-8W_Dual",
               ds="https://www.vishay.com/docs/75966/sqs966enw.pdf",
               mpn="SQS966ENW-T1_GE3", mfr="Vishay Siliconix", value="SQS966ENW")
 

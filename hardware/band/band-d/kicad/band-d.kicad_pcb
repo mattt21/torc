@@ -1629,7 +1629,7 @@
 			)
 		)
 	)
-	(footprint "healthkit:Epson_FC1610BN_1.6x1.0mm"
+	(footprint "torc:Epson_FC1610BN_1.6x1.0mm"
 		(layer "F.Cu")
 		(uuid "1247309e-107d-4827-999d-d8c76a1126ff")
 		(at 123.95 109.85 -90)
@@ -2142,7 +2142,7 @@
 			)
 		)
 	)
-	(footprint "healthkit:Renesas_FCQFN-12_3x3mm_P0.65mm"
+	(footprint "torc:Renesas_FCQFN-12_3x3mm_P0.65mm"
 		(layer "F.Cu")
 		(uuid "1af6dc4e-bfaa-4127-a2eb-26a0dbc21ae4")
 		(at 111.2 119.8)
@@ -3205,7 +3205,7 @@
 			)
 		)
 	)
-	(footprint "healthkit:Bourns_SF-0603F_0603"
+	(footprint "torc:Bourns_SF-0603F_0603"
 		(layer "F.Cu")
 		(uuid "1ddc9b0c-0765-46fa-9bf1-c9e8d1e9dc17")
 		(at 119.55 103.15)
@@ -3396,7 +3396,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "healthkit:ADI_LGA-12_2.2x2.3mm_CC-12-4"
+	(footprint "torc:ADI_LGA-12_2.2x2.3mm_CC-12-4"
 		(layer "F.Cu")
 		(uuid "1dee8436-f817-4168-a8fa-2d35ccf6cd79")
 		(at 125 118.6)
@@ -3827,7 +3827,7 @@
 			)
 		)
 	)
-	(footprint "healthkit:TDK_TFM201610ALM_2.0x1.6mm"
+	(footprint "torc:TDK_TFM201610ALM_2.0x1.6mm"
 		(layer "F.Cu")
 		(uuid "2069ce5b-cd55-4a63-850f-706e27782fe0")
 		(at 116.75 118.6)
@@ -4328,7 +4328,7 @@
 			)
 		)
 	)
-	(footprint "healthkit:Harwin_S7241-45R_Spring_3.0x1.5mm"
+	(footprint "torc:Harwin_S7241-45R_Spring_3.0x1.5mm"
 		(layer "F.Cu")
 		(uuid "30a92c5d-aaaf-46f9-a5b3-7a52e28b341b")
 		(at 112.6 101.35)
@@ -6695,7 +6695,7 @@
 			)
 		)
 	)
-	(footprint "healthkit:ams_WLCSP-42_2.77x2.50mm_P0.4mm"
+	(footprint "torc:ams_WLCSP-42_2.77x2.50mm_P0.4mm"
 		(layer "F.Cu")
 		(uuid "4165bfdf-9d6d-480e-8681-eb5a3ac66196")
 		(at 119.5 105.8)
@@ -7217,7 +7217,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "healthkit:Harwin_S7241-45R_Spring_3.0x1.5mm"
+	(footprint "torc:Harwin_S7241-45R_Spring_3.0x1.5mm"
 		(layer "F.Cu")
 		(uuid "42b152b3-664f-4392-b251-4f5beef481d7")
 		(at 122.2 101.35)
@@ -8532,7 +8532,7 @@
 			)
 		)
 	)
-	(footprint "healthkit:Johanson_2450AT18D0100_3.2x1.6mm"
+	(footprint "torc:Johanson_2450AT18D0100_3.2x1.6mm"
 		(layer "F.Cu")
 		(uuid "51fd1d1b-dc8f-4de8-b611-f93bf8bd67cd")
 		(at 144.7 112 90)
@@ -8917,7 +8917,7 @@
 			)
 		)
 	)
-	(footprint "healthkit:Vishay_PowerPAK_1212-8W_Dual"
+	(footprint "torc:Vishay_PowerPAK_1212-8W_Dual"
 		(layer "F.Cu")
 		(uuid "56f1e302-d310-4128-a334-30d2b7416128")
 		(at 128.6 102.35)
@@ -9249,7 +9249,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "healthkit:Cell_Tab_Pads_2x1.5x2.5mm_P3.0mm"
+	(footprint "torc:Cell_Tab_Pads_2x1.5x2.5mm_P3.0mm"
 		(layer "F.Cu")
 		(uuid "58685ce0-c758-4771-8332-d38bdba2d479")
 		(at 103.75 117.4)
@@ -12559,7 +12559,7 @@
 			)
 		)
 	)
-	(footprint "healthkit:TI_DSBGA-6_YBH_1.29x0.90mm_P0.4mm"
+	(footprint "torc:TI_DSBGA-6_YBH_1.29x0.90mm_P0.4mm"
 		(layer "F.Cu")
 		(uuid "7265b35e-2dac-4b7c-be0d-0b561f01aa2c")
 		(at 117.15 116.3 90)
@@ -14295,7 +14295,7 @@
 			)
 		)
 	)
-	(footprint "healthkit:LRA_Pads_2x1.5x2.0mm_P2.5mm"
+	(footprint "torc:LRA_Pads_2x1.5x2.0mm_P2.5mm"
 		(layer "F.Cu")
 		(uuid "8d6c5ca9-39d7-484b-9c67-aece2361c8b8")
 		(at 117.5 121.8)
@@ -17767,7 +17767,7 @@
 			)
 		)
 	)
-	(footprint "healthkit:Texas_DLC0008B_VSON-HR-8_2.0x1.5mm_P0.5mm"
+	(footprint "torc:Texas_DLC0008B_VSON-HR-8_2.0x1.5mm_P0.5mm"
 		(layer "F.Cu")
 		(uuid "abe35ff7-e535-456d-a53e-cd1514354f6b")
 		(at 115.85 111.45)
@@ -19581,7 +19581,7 @@
 			)
 		)
 	)
-	(footprint "healthkit:Bourns_SOD-323_CDSOD323"
+	(footprint "torc:Bourns_SOD-323_CDSOD323"
 		(layer "F.Cu")
 		(uuid "c16d4278-05cb-4cd6-ae95-7f9bd0ac4020")
 		(at 112.4 103.45)
@@ -20225,7 +20225,7 @@
 			)
 		)
 	)
-	(footprint "healthkit:TDK_TFM201610ALM_2.0x1.6mm"
+	(footprint "torc:TDK_TFM201610ALM_2.0x1.6mm"
 		(layer "F.Cu")
 		(uuid "c4770619-a229-48cf-b128-d7b1a0e84555")
 		(at 118.25 111.5 90)
@@ -21197,7 +21197,7 @@
 			)
 		)
 	)
-	(footprint "healthkit:Bourns_SOD-323_CDSOD323"
+	(footprint "torc:Bourns_SOD-323_CDSOD323"
 		(layer "F.Cu")
 		(uuid "ce836f53-4854-4032-b97b-6ddc9f38c578")
 		(at 125.65 102.25 90)
@@ -21376,7 +21376,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "healthkit:ADI_DFN-10-1EP_3x3mm_P0.5mm_DD10"
+	(footprint "torc:ADI_DFN-10-1EP_3x3mm_P0.5mm_DD10"
 		(layer "F.Cu")
 		(uuid "d08925c2-c4d6-44ea-9520-e8b068de4069")
 		(at 134.6 102.35 180)
@@ -23445,7 +23445,7 @@
 			)
 		)
 	)
-	(footprint "healthkit:Harwin_S7241-45R_Spring_3.0x1.5mm"
+	(footprint "torc:Harwin_S7241-45R_Spring_3.0x1.5mm"
 		(layer "F.Cu")
 		(uuid "ded6e216-e0b6-466b-bbd5-ddc4c41e37f6")
 		(at 117.4 101.35)
@@ -24089,7 +24089,7 @@
 			)
 		)
 	)
-	(footprint "healthkit:Bourns_SOD-323_CDSOD323"
+	(footprint "torc:Bourns_SOD-323_CDSOD323"
 		(layer "F.Cu")
 		(uuid "e536836a-7827-44d4-ac90-4e6011cb5538")
 		(at 122.9 103.35)
@@ -25067,7 +25067,7 @@
 			)
 		)
 	)
-	(footprint "healthkit:Band_Electrode_Contact_2x2mm"
+	(footprint "torc:Band_Electrode_Contact_2x2mm"
 		(layer "F.Cu")
 		(uuid "f2b0efe6-aa18-4f3d-a6fa-9b1be80f8ea9")
 		(at 123.5 122)
@@ -26904,7 +26904,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "healthkit:Harwin_S7241-45R_Spring_3.0x1.5mm"
+	(footprint "torc:Harwin_S7241-45R_Spring_3.0x1.5mm"
 		(layer "B.Cu")
 		(uuid "342a7ff8-0a2e-413f-a5a2-d54858e27e38")
 		(at 121.5 117.6 180)
@@ -27102,7 +27102,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "healthkit:TI_DSBGA-6_YBG_1.49x0.95mm_P0.4mm"
+	(footprint "torc:TI_DSBGA-6_YBG_1.49x0.95mm_P0.4mm"
 		(layer "B.Cu")
 		(uuid "3849fc6e-1fb9-49ea-b8ba-ad450f7c3def")
 		(at 121.5 120.6 90)
@@ -27978,7 +27978,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "healthkit:ams_SFH7074_12.0x4.1mm"
+	(footprint "torc:ams_SFH7074_12.0x4.1mm"
 		(layer "B.Cu")
 		(uuid "6ca5da3d-48e9-428f-9d7c-02a4ea2ad4e4")
 		(at 123 112 180)
@@ -28251,7 +28251,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "healthkit:Harwin_S7241-45R_Spring_3.0x1.5mm"
+	(footprint "torc:Harwin_S7241-45R_Spring_3.0x1.5mm"
 		(layer "B.Cu")
 		(uuid "70cc2d93-e0b4-4e6e-a8a2-eb5a2f0d6f01")
 		(at 114.8 112 90)
@@ -29209,7 +29209,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "healthkit:Harwin_S7241-45R_Spring_3.0x1.5mm"
+	(footprint "torc:Harwin_S7241-45R_Spring_3.0x1.5mm"
 		(layer "B.Cu")
 		(uuid "d18ef9f3-2902-4208-9e4f-a9bd02ff2418")
 		(at 133.5 112 90)

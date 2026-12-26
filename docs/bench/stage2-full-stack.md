@@ -33,6 +33,8 @@
 
 ## 3. Raw Capture Log (Stage 2 Full Bench Stack — Live Fingertip)
 
+*Captured before the project was named Torc, so the banner shows the earlier working name.*
+
 ```text
 *** Booting nRF Connect SDK v3.4.2-f0b8ad4c7377 ***
 *** Using Zephyr OS v4.4.2-9133dab6b066 ***

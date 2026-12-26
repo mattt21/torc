@@ -1,5 +1,5 @@
 /*
- * Health Band firmware. For now the application is the boot self-test:
+ * Torc firmware. For now the application is the boot self-test:
  * it runs once after reset, prints its result, and idles.
  *
  * SPDX-License-Identifier: Apache-2.0

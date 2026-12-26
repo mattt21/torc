@@ -2529,7 +2529,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "healthkit:Texas_DLC0008B_VSON-HR-8_2.0x1.5mm_P0.5mm"
+		(property "Footprint" "torc:Texas_DLC0008B_VSON-HR-8_2.0x1.5mm_P0.5mm"
 			(at 0 -16.51 0)
 			(effects
 				(font
@@ -2760,7 +2760,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "healthkit:TI_DSBGA-6_YBH_1.29x0.90mm_P0.4mm"
+		(property "Footprint" "torc:TI_DSBGA-6_YBH_1.29x0.90mm_P0.4mm"
 			(at 0 -13.97 0)
 			(effects
 				(font
@@ -2955,7 +2955,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "healthkit:ams_WLCSP-42_2.77x2.50mm_P0.4mm"
+		(property "Footprint" "torc:ams_WLCSP-42_2.77x2.50mm_P0.4mm"
 			(at 0 -39.37 0)
 			(effects
 				(font
@@ -3975,7 +3975,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "healthkit:ams_SFH7074_12.0x4.1mm"
+		(property "Footprint" "torc:ams_SFH7074_12.0x4.1mm"
 			(at 0 -21.59 0)
 			(effects
 				(font
@@ -4242,7 +4242,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "healthkit:TI_DSBGA-6_YBG_1.49x0.95mm_P0.4mm"
+		(property "Footprint" "torc:TI_DSBGA-6_YBG_1.49x0.95mm_P0.4mm"
 			(at 0 -13.97 0)
 			(effects
 				(font
@@ -4437,7 +4437,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "healthkit:ADI_LGA-12_2.2x2.3mm_CC-12-4"
+		(property "Footprint" "torc:ADI_LGA-12_2.2x2.3mm_CC-12-4"
 			(at 0 -24.13 0)
 			(effects
 				(font
@@ -4740,7 +4740,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "healthkit:Renesas_FCQFN-12_3x3mm_P0.65mm"
+		(property "Footprint" "torc:Renesas_FCQFN-12_3x3mm_P0.65mm"
 			(at 0 -24.13 0)
 			(effects
 				(font
@@ -5292,7 +5292,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "healthkit:Johanson_2450AT18D0100_3.2x1.6mm"
+		(property "Footprint" "torc:Johanson_2450AT18D0100_3.2x1.6mm"
 			(at 0 -13.97 0)
 			(effects
 				(font
@@ -5592,7 +5592,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "healthkit:ADI_DFN-10-1EP_3x3mm_P0.5mm_DD10"
+		(property "Footprint" "torc:ADI_DFN-10-1EP_3x3mm_P0.5mm_DD10"
 			(at 0 -21.59 0)
 			(effects
 				(font
@@ -5877,7 +5877,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "healthkit:Vishay_PowerPAK_1212-8W_Dual"
+		(property "Footprint" "torc:Vishay_PowerPAK_1212-8W_Dual"
 			(at 0 -16.51 0)
 			(effects
 				(font

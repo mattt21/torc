@@ -111,7 +111,7 @@ Keep the DK's USB-C cable (`J3`) connected throughout (debugger + console); Nord
 
 **Charger safety & `nPM1304` vs. `nPM1300` warning:**
 - The DK build (`nrf54l15dk_nrf54l15_cpuapp.overlay`) selects `nordic,npm1304-charger` and verifies `nPM1304` register encodings (`BCHGVTERM = 6` → 4.20 V normal, `BCHGVTERMR = 4` → 4.10 V warm from +38 °C, hot stop +42 °C, cold/cool +11 °C, 1-byte `BCHGISETMSB = 128` → 64 mA, fixed 125 mA discharge limit). Charging stays **disabled** unless `CONFIG_BAND_SELFTEST_ENABLE_CHARGING=y`.
-- **Never flash a pod (`healthkit_band_d`) binary onto the `nPM1304-EK`:** `nPM1300` VTERM codes `8`/`6` would program 4.30 V / 4.20 V (+100 mV overvoltage) on an `nPM1304`.
+- **Never flash a pod (`torc_band_d`) binary onto the `nPM1304-EK`:** `nPM1300` VTERM codes `8`/`6` would program 4.30 V / 4.20 V (+100 mV overvoltage) on an `nPM1304`.
 - **Cells:** The `nPM1304-EK`'s bundled 20 mAh cell is rated for only 10 mA charging; **never enable `CONFIG_BAND_SELFTEST_ENABLE_CHARGING=y` with that cell connected.** Do not charge uncharacterized bench cells (`MIKROE-2625` without verified spec). Always verify `J1`/`J2` polarity (`pin 1 = GND`) with a DMM before plugging any cell.
 - To test NTC thresholds on `P3` pin 2 to ground (10 kΩ, B = 3380): +11 °C cold cutoff ≈ 17.45 kΩ (18.2 kΩ blocks, 16.9 kΩ allows); +38 °C warm step ≈ 6.1 kΩ; +42 °C hot stop ≈ 5.3 kΩ.
 

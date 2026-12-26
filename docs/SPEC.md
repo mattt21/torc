@@ -1,4 +1,4 @@
-# Health Band: requirements and architecture (Rev D)
+# Torc: requirements and architecture (Rev D)
 
 Requirement numbers (`BND-xx`) are used across the docs and test guides. **EVT0** is the first engineering build, **DVT** is the refined build that follows it, and **DNP** marks a part left off the board. Numbers marked pending or target have not been measured yet.
 
@@ -57,7 +57,7 @@ Raw signals are always available (`BND-22`, `BND-25`), so any algorithm can be r
 |---|---|---|
 | **BND-04** | Offline storage: **≥7 days** continuous raw PPG + motion + snapshots, and ≥30 days features | `Winbond W25N02JWZEIF` **256 MB (2 Gbit)** 1.8 V SLC NAND on `+VSTORE` + lossless delta-Rice compression (firmware strictly enforces `EF BF 22` density gate; verify real cadence & compression ratio on EVT0) |
 | **BND-16** | BLE range **≥3 m** on the wrist in both orientations | `Johanson 2450AT18D0100` (72% eff.) on controlled 50 Ω **6-layer `JLC06101H-3313`** feed (0.16 mm over 0.0994 mm L1–L2 prepreg, `C109` local `F.Cu` return to `VSS_PA`); production dual-PCB places antenna 7–8 mm above skin |
-| **BND-22** | Single Zephyr/SDK codebase, configured by build options | Unified `firmware/band/` (`healthkit_band_d`) |
+| **BND-22** | Single Zephyr/SDK codebase, configured by build options | Unified `firmware/band/` (`torc_band_d`) |
 | **BND-23** | Algorithms versioned independently; raw inputs retained (`BND-25`) | Immutable versioned blocks exported as EDF+ / Parquet with monotonic timestamps, SQI, and motion context |
 | **BND-25** | Keep raw data: every reading an algorithm uses is stored raw with its signal-quality figures, so any result can be recomputed later | Raw blocks stored next to derived values |
 
